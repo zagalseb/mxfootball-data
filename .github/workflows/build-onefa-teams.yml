@@ -1,11 +1,11 @@
-name: Generar parquet de equipos
+name: Generar parquet de equipos ONEFA
 
 on:
   push:
     branches: [main]
     paths:
-      - "data-raw/teams.csv"
-      - "scripts/build_teams.py"
+      - "data-raw/onefa/teams.csv"
+      - "scripts/onefa/build_teams.py"
   workflow_dispatch:
 
 permissions:
@@ -27,14 +27,14 @@ jobs:
         run: pip install pandas pyarrow
 
       - name: Validar el CSV y generar el parquet
-        run: python scripts/build_teams.py
+        run: python scripts/onefa/build_teams.py
 
       - name: Guardar el parquet si cambió
         run: |
-          if [ -n "$(git status --porcelain teams/)" ]; then
+          if [ -n "$(git status --porcelain onefa/teams/)" ]; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add teams/onefa_teams.parquet
+            git add onefa/teams/onefa_teams.parquet
             git commit -m "Actualizar onefa_teams.parquet"
             git push
           else

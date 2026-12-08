@@ -1,7 +1,7 @@
-"""Genera teams/onefa_teams.parquet a partir de data-raw/teams.csv.
+"""Genera onefa/teams/onefa_teams.parquet a partir de data-raw/onefa/teams.csv.
 
 Uso (desde la raiz del repo):
-    python scripts/build_teams.py
+    python scripts/onefa/build_teams.py
 
 Valida el CSV antes de escribir el parquet. Si algo falla, no escribe nada.
 """
@@ -11,9 +11,9 @@ from pathlib import Path
 
 import pandas as pd
 
-ROOT = Path(__file__).resolve().parent.parent
-ENTRADA = ROOT / "data-raw" / "teams.csv"
-SALIDA = ROOT / "teams" / "onefa_teams.parquet"
+ROOT = Path(__file__).resolve().parents[2]
+ENTRADA = ROOT / "data-raw" / "onefa" / "teams.csv"
+SALIDA = ROOT / "onefa" / "teams" / "onefa_teams.parquet"
 
 COLUMNAS = [
     "id", "nombre", "nombre_corto", "abreviatura", "institucion",
