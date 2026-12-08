@@ -30,7 +30,7 @@ if (!LIB) { console.error('Falta --lib <ruta a stats-lib.js>'); process.exit(1) 
 const lib = await import(pathToFileURL(path.resolve(LIB)).href)
 const {
   formatPlay, playNetYards, playTouchdown, resolvePlay, computeDrives, driveEndLabel,
-  _firstDownsOnPlay, downDistLabel, isGoalToGo, flagOutcome,
+  _firstDownsOnPlay, downDistLabel, isGoalToGo, flagOutcome, flagEnforcement,
 } = lib
 
 // ── Supabase (solo lectura, anon key publica) ───────────────────────────────
@@ -59,6 +59,26 @@ function ref(r) {
   const name = [r.nombre, r.apellido].filter(Boolean).join(' ').trim() || (r.name || '').trim() || null
   return { name, jersey: r.number ?? null, id: r.id ?? r.player_id ?? null }
 }
+// Yardas que le faltan a `team` para anotar desde `spot` ({team, yard}).
+const toGoal = (team, spot) => (spot && spot.team != null && spot.yard != null)
+  ? (spot.team === team ? 100 - spot.yard : spot.yard) : null
+
+// Castigos aceptados de una jugada (flag_1/flag_2, o la jugada PENALTY sola).
+function acceptedFlags(p) {
+  if (p.play_type === 'PENALTY') {
+    if (p.penalty_result !== 'accepted') return []
+    return [{ n: 0, team: p.penalty_team, infraction: p.penalty_infraction, enforced: 'previous',
+              timing: 'dead', new_los: p.penalty_new_los, foul_spot: null, by: p.penalty_by,
+              down_result: p.penalty_down_result }]
+  }
+  return [1, 2].filter(n => flagEnforcement(p, n)).map(n => ({
+    n, team: p[`flag_${n}_team`], infraction: p[`flag_${n}_infraction`], enforced: flagEnforcement(p, n),
+    timing: p[`flag_${n}_timing`] ?? null, new_los: p[`flag_${n}_new_los`] ?? null,
+    foul_spot: p[`flag_${n}_foul_spot`] ?? null, by: p[`flag_${n}_by`], down_result: p[`flag_${n}_down_result`],
+  }))
+}
+const anyFlag = p => p.play_type === 'PENALTY' || [1, 2].some(n => p[`flag_${n}_infraction`])
+
 const yardText = fp => (fp && fp.team != null && fp.yard != null)
   ? (fp.yard === 50 ? '50' : `${fp.team} ${fp.yard}`) : null
 
@@ -137,8 +157,22 @@ for (const g of games) {
     const lostFumble = (p.fumble_recovery_team && p.fumble_recovery_team !== pos) ||
       (p.snap_fumble_recovery_team && p.snap_fumble_recovery_team !== pos)
     const isScrimmage = ['RUSH', 'PASS', 'SNAP_FUMBLE'].includes(p.play_type)
-    const penaltyFlag = p.play_type === 'PENALTY' || !!p.flag_1_infraction
-    const pen = p.penalty_infraction || p.flag_1_infraction || null
+    const flags = acceptedFlags(p)
+    const lastFlag = flags[flags.length - 1] || null
+    const pen = lastFlag?.infraction || p.penalty_infraction || p.flag_1_infraction || null
+    // Yardas de la jugada (sin castigo): scrimmage via stats-lib (ya corta en el
+    // spot foul y vale 0 si el castigo anula la jugada). 0 en incompletos.
+    const yardsGained = isScrimmage
+      ? (fo?.voided ? 0 : (yds ?? (p.play_type === 'PASS' ? 0 : null)))
+      : null
+    // Donde quedo el balon despues de aplicar el castigo (perspectiva de la ofensiva).
+    const startToGoal = toGoal(pos, p.field_pos) ?? p.yardline_100
+    const newLos = lastFlag?.new_los || null
+    const afterToGoal = newLos ? toGoal(pos, newLos) : null
+    // Total que se movio el balon por la jugada + castigo, y la parte del castigo.
+    const totalYards = afterToGoal != null && startToGoal != null ? startToGoal - afterToGoal : null
+    const ydsPenalty = flags.length && totalYards != null
+      ? totalYards - (yardsGained ?? 0) : (flags.length ? null : 0)
     const drv = driveOf.get(p0.id) || {}
     const qbL = p.qbmap_launch, qbT = p.qbmap_target
     const passer = ref(p.pass_by), rusher = ref(p.rush_by ?? (p.pass_result === 'scramble' || p.pass_result === 'sack' ? p.pass_by : null))
@@ -148,7 +182,7 @@ for (const g of games) {
     const kicker = ref(p.kicked_by), punter = ref(p.punted_by)
     const returner = ref(p.kick_returned_by ?? p.punt_returned_by ?? p.returned_by)
     const sack = ref(p.sack_by), intc = ref(p.intercepted_by), pbu = ref(p.broken_up_by), hurry = ref(p.qb_hurried_by)
-    const penP = ref(p.penalty_by ?? p.flag_1_by)
+    const penP = ref(lastFlag?.by ?? p.penalty_by ?? p.flag_1_by)
 
     rows.push({
       // identificacion
@@ -168,7 +202,9 @@ for (const g of games) {
       // jugada
       play_type: p.play_type, play_result: p.result ?? null, pass_result: p.pass_result ?? null,
       kick_type: p.kick_type ?? null, type_text: typeText(p, td), text: formatPlay(p0),
-      yards_gained: yds ?? (p.play_type === 'PASS' && !['complete', 'sack', 'scramble'].includes(p.pass_result) ? 0 : null),
+      yards_gained: yardsGained,
+      yds_penalty: ydsPenalty,
+      net_yards_raw: p0.net_yards ?? null,
       scrimmage_play: isScrimmage, rush: p.play_type === 'RUSH' || ['scramble'].includes(p.pass_result),
       pass: p.play_type === 'PASS' && p.pass_result !== 'scramble',
       complete: p.pass_result === 'complete', sack: p.pass_result === 'sack',
@@ -179,10 +215,17 @@ for (const g of games) {
       fg_result: p.fg_result ?? null, pat_result: p.pat_kick_result ?? null,
       kick_distance: p.kick_distance ?? null,
       // castigos
-      penalty_flag: penaltyFlag, penalty_code: pen?.code ?? null, penalty_label: pen?.label ?? null,
-      penalty_team: p.penalty_team ?? p.flag_1_team ?? null,
-      penalty_result: p.penalty_result ?? p.flag_1_result ?? null,
+      penalty_flag: anyFlag(p), penalty_accepted: flags.length > 0, penalty_count: flags.length,
+      penalty_code: pen?.code ?? null, penalty_label: pen?.label ?? null,
+      penalty_team: lastFlag?.team ?? p.penalty_team ?? p.flag_1_team ?? null,
+      penalty_on_offense: lastFlag ? lastFlag.team === pos : null,
+      penalty_result: p.play_type === 'PENALTY' ? (p.penalty_result ?? null) : (p.flag_2_result ? `${p.flag_1_result}/${p.flag_2_result}` : (p.flag_1_result ?? null)),
+      penalty_enforced: lastFlag?.enforced ?? null, penalty_timing: lastFlag?.timing ?? null,
+      penalty_down_result: lastFlag?.down_result ?? null,
+      penalty_foul_spot_yardline_100: lastFlag?.foul_spot ? toGoal(pos, lastFlag.foul_spot) : null,
+      penalty_new_los_yardline_100: afterToGoal,
       penalty_player_name: penP.name, penalty_player_jersey: penP.jersey,
+      total_yards: flags.length ? totalYards : yardsGained,
       // jugadores
       passer_player_name: passer.name, passer_player_jersey: passer.jersey, passer_player_id: passer.id,
       rusher_player_name: rusher.name, rusher_player_jersey: rusher.jersey, rusher_player_id: rusher.id,
@@ -208,7 +251,24 @@ for (const g of games) {
       end_home_score: endHome, end_away_score: endAway,
     })
   })
+
+  // Revision: en una serie que sigue (misma posesion, sin anotacion ni cambio
+  // de cuarto/patada), el cambio real de yardline hasta la siguiente jugada
+  // debe ser yards_gained + yds_penalty.
+  const mine = rows.filter(r => r.game_id === g.id)
+  mine.forEach((r, i) => {
+    const n = mine[i + 1]
+    const comparable = n && r.down != null && n.down != null && n.pos_team === r.pos_team &&
+      !r.scoring_play && !r.turnover && !['PUNT', 'KICK', 'PAT_TRY'].includes(r.play_type)
+    r.los_change_next = comparable ? r.yardline_100 - n.yardline_100 : null
+    const mov = r.total_yards ?? r.yards_gained
+    r.yardas_cuadran = comparable && mov != null ? mov === r.los_change_next : null
+  })
 }
+
+const malas = rows.filter(r => r.yardas_cuadran === false)
+console.log(`Revision de yardas: ${rows.filter(r => r.yardas_cuadran === true).length} cuadran, ${malas.length} no cuadran`)
+for (const r of malas) console.log(`  NO CUADRA ${r.game_slug || r.game_id} seq ${r.seq}: jugada ${r.yards_gained} + castigo ${r.yds_penalty} vs cambio real ${r.los_change_next} | ${r.text}`)
 
 // ── Salida ──────────────────────────────────────────────────────────────────
 fs.mkdirSync(OUT, { recursive: true })
