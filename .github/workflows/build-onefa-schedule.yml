@@ -1,0 +1,39 @@
+name: Generar calendario ONEFA
+
+# Diario (2:15 am hora de Mexico) y manual. Guarda el parquet solo si cambio.
+on:
+  schedule:
+    - cron: "15 8 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "data-raw/onefa/covercero_team_crosswalk.csv"
+      - "scripts/onefa/build_schedule.py"
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q pandas pyarrow
+      - name: Generar el calendario
+        run: python scripts/onefa/build_schedule.py
+      - name: Guardar el parquet si cambio
+        run: |
+          if [ -n "$(git status --porcelain onefa/schedule/)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add onefa/schedule/onefa_schedule.parquet
+            git commit -m "Actualizar onefa_schedule.parquet"
+            git pull --rebase -q origin main
+            git push
+          else
+            echo "El calendario no cambio."
+          fi
