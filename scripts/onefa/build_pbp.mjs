@@ -201,10 +201,6 @@ for (const g of games) {
       const end = newLos || p.at || p.punt_fair_catch_at || p.punt_downed_at || p.punt_oob_at || p.kick_return_at || p.kicked_to
       net = end ? startToGoal - toGoal(pos, end) : (yardsGained ?? 0); netRule = end ? 'fin_de_jugada' : 'sin_spot'
     }
-    // Castigo: la parte de net_yards que no viene de la jugada (sin fumbles de por medio).
-    const ydsPenalty = !flags.length ? 0
-      : (!fumble && p.pass_result !== 'intercepted') ? net - (yardsGained ?? 0)
-      : (afterToGoal != null ? startToGoal - afterToGoal - (yardsGained ?? 0) : null)
     // Patadas
     let kickYards = null, returnYards = null
     if (p.play_type === 'KICK' && p.kick_type === 'kickoff' || p.play_type === 'PUNT') {
@@ -218,9 +214,26 @@ for (const g of games) {
       if (caught && retEnd) returnYards = toGoal(recv, caught) - toGoal(recv, retEnd)
     }
     if (p.play_type === 'KICK' && p.kick_type === 'field_goal') kickYards = p.kick_distance ?? null
+    // Castigo: la parte de net_yards que viene de castigos (positiva = a favor
+    // del equipo que tenia el balon al empezar).
+    let ydsPenalty = 0
+    if (flags.length) {
+      const isKick = p.play_type === 'PUNT' || (p.play_type === 'KICK' && p.kick_type === 'kickoff')
+      if (fo?.voided || p.play_type === 'PENALTY') ydsPenalty = net                     // no play: todo es castigo
+      else if (isKick) {                                                                 // desde el foul spot o el fin del regreso
+        const before = lastFlag.foul_spot || (p.play_type === 'PUNT' ? p.punt_return_at : p.kick_return_at) ||
+          (p.play_type === 'PUNT' ? (p.punt_kicked_to || p.punt_fair_catch_at) : p.kicked_to)
+        ydsPenalty = before && afterToGoal != null ? toGoal(pos, before) - afterToGoal : null
+      }
+      else if (!fumble && p.pass_result !== 'intercepted') ydsPenalty = net - (yardsGained ?? 0)
+      else ydsPenalty = afterToGoal != null ? startToGoal - afterToGoal - (yardsGained ?? 0) : null
+    }
     // Revision: sin castigo, fumble ni patada, net_yards debe ser igual a yards.
     // En un castigo solo, net_yards debe coincidir con la nueva LOS capturada.
     let netCheck = null
+    if (netRule === 'incompleto' && sameHalf && next.field_pos && next.possession === pos) {
+      netCheck = startToGoal === toGoal(pos, next.field_pos) ? 'ok' : 'revisar'   // la LOS no debe moverse
+    }
     if (netRule === 'los_siguiente') {
       if (isScrimmage && !flags.length && !fumble) netCheck = net === yardsGained ? 'ok' : 'revisar'
       else if (flags.length && afterToGoal != null && !fumble) netCheck = (startToGoal - afterToGoal) === net ? 'ok' : 'revisar'
