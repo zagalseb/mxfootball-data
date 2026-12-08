@@ -1,8 +1,9 @@
 name: Generar play-by-play ONEFA
 
-# Por ahora solo manual. Genera el CSV y lo deja como artifact de la corrida
-# (pestana Actions -> la corrida -> Artifacts) y una copia en la rama
-# pbp-preview para revisarlo. Todavia no publica releases.
+# Manual. Genera un parquet por temporada.
+#   publicar = false: solo vista previa (artifact + rama pbp-preview).
+#   publicar = true:  sube los parquet al release `onefa_pbp` (solo juegos
+#                     aprobados) o `onefa_pbp_preview` (si incluye no aprobados).
 on:
   workflow_dispatch:
     inputs:
@@ -16,6 +17,10 @@ on:
         default: ""
       incluir_no_aprobados:
         description: "Incluir juegos final sin aprobar (solo para pruebas)"
+        type: boolean
+        default: false
+      publicar:
+        description: "Subir los parquet al release"
         type: boolean
         default: false
 
@@ -41,6 +46,11 @@ jobs:
         with:
           node-version: "22"
 
+      - name: Preparar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
       - name: Generar CSV
         run: |
           ARGS="--lib frmx/shared/stats-lib.js --out out"
@@ -49,18 +59,36 @@ jobs:
           if [ "${{ inputs.incluir_no_aprobados }}" = "true" ]; then ARGS="$ARGS --incluir-no-aprobados"; fi
           node scripts/onefa/build_pbp.mjs $ARGS
 
-      - name: Guardar CSV como artifact
+      - name: Convertir a parquet
+        run: |
+          pip install -q pandas pyarrow
+          python scripts/onefa/csv_to_parquet.py out
+
+      - name: Guardar como artifact
         uses: actions/upload-artifact@v4
         with:
           name: onefa-pbp
-          path: out/*.csv
+          path: out/*
 
-      - name: Copiar CSV a la rama pbp-preview
+      - name: Copiar a la rama pbp-preview
         run: |
-          mkdir -p /tmp/preview && cp out/*.csv /tmp/preview/
+          mkdir -p /tmp/preview && cp out/* /tmp/preview/
           cd /tmp/preview
           git init -q -b pbp-preview
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A && git commit -qm "Vista previa del play-by-play ONEFA"
           git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" pbp-preview
+
+      - name: Publicar en el release
+        if: ${{ inputs.publicar && inputs.game == '' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG=onefa_pbp
+          if [ "${{ inputs.incluir_no_aprobados }}" = "true" ]; then TAG=onefa_pbp_preview; fi
+          gh release view "$TAG" >/dev/null 2>&1 || gh release create "$TAG" \
+            --title "$TAG" \
+            --notes "Play-by-play de la ONEFA, un archivo por temporada (onefa_pbp_<temporada>.parquet). Se lee con mxfootball.load_onefa_pbp(). Reglas de yardas: docs/net_yards.md"
+          gh release upload "$TAG" out/*.parquet --clobber
+          echo "Publicado en el release $TAG"

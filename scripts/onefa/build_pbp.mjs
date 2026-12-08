@@ -251,7 +251,7 @@ for (const g of games) {
 
     rows.push({
       // identificacion
-      season: g.temporada, week: g.semana, game_id: g.id, game_slug: g.slug ?? null,
+      season: g.temporada ?? (g.kickoff ? String(new Date(g.kickoff).getFullYear()) : null), week: g.semana, game_id: g.id, game_slug: g.slug ?? null,
       aprobado: g.aprobado === true, home_team: home, away_team: away,
       play_id: p0.id, seq: p.seq, game_play_number: i + 1,
       drive_number: drv.n ?? null, drive_play_number: drv.j ?? null, drive_result: drv.result ?? null,
@@ -330,7 +330,18 @@ const esc = v => {
   const s = String(v)
   return /[",\n]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s
 }
-const name = GAME ? `onefa_pbp_${(games[0].slug || games[0].id)}` : `onefa_pbp_${TEMPORADA || 'todas'}`
-const csvPath = path.join(OUT, `${name}.csv`)
-fs.writeFileSync(csvPath, [cols.join(','), ...rows.map(r => cols.map(c => esc(r[c])).join(','))].join('\n') + '\n')
-console.log(`OK: ${rows.length} jugadas de ${games.length} juego(s), ${cols.length} columnas -> ${csvPath}`)
+const writeCsv = (file, rs) =>
+  fs.writeFileSync(file, [cols.join(','), ...rs.map(r => cols.map(c => esc(r[c])).join(','))].join('\n') + '\n')
+if (GAME) {
+  const csvPath = path.join(OUT, `onefa_pbp_${games[0].slug || games[0].id}.csv`)
+  writeCsv(csvPath, rows)
+  console.log(`OK: ${rows.length} jugadas, ${cols.length} columnas -> ${csvPath}`)
+} else {
+  // Un archivo por temporada: onefa_pbp_2026.csv (como play_by_play_2024 de sportsdataverse)
+  const bySeason = Map.groupBy(rows, r => r.season ?? 'sin_temporada')
+  for (const [season, rs] of bySeason) {
+    const csvPath = path.join(OUT, `onefa_pbp_${season}.csv`)
+    writeCsv(csvPath, rs)
+    console.log(`OK: temporada ${season}: ${rs.length} jugadas de ${new Set(rs.map(r => r.game_id)).size} juego(s) -> ${csvPath}`)
+  }
+}
