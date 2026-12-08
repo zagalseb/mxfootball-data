@@ -1,7 +1,8 @@
 name: Generar play-by-play ONEFA
 
 # Por ahora solo manual. Genera el CSV y lo deja como artifact de la corrida
-# (pestana Actions -> la corrida -> Artifacts). Todavia no publica releases.
+# (pestana Actions -> la corrida -> Artifacts) y una copia en la rama
+# pbp-preview para revisarlo. Todavia no publica releases.
 on:
   workflow_dispatch:
     inputs:
@@ -19,7 +20,7 @@ on:
         default: false
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   build:
@@ -53,3 +54,13 @@ jobs:
         with:
           name: onefa-pbp
           path: out/*.csv
+
+      - name: Copiar CSV a la rama pbp-preview
+        run: |
+          mkdir -p /tmp/preview && cp out/*.csv /tmp/preview/
+          cd /tmp/preview
+          git init -q -b pbp-preview
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A && git commit -qm "Vista previa del play-by-play ONEFA"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" pbp-preview
