@@ -160,19 +160,71 @@ for (const g of games) {
     const flags = acceptedFlags(p)
     const lastFlag = flags[flags.length - 1] || null
     const pen = lastFlag?.infraction || p.penalty_infraction || p.flag_1_infraction || null
-    // Yardas de la jugada (sin castigo): scrimmage via stats-lib (ya corta en el
-    // spot foul y vale 0 si el castigo anula la jugada). 0 en incompletos.
-    const yardsGained = isScrimmage
-      ? (fo?.voided ? 0 : (yds ?? (p.play_type === 'PASS' ? 0 : null)))
-      : null
-    // Donde quedo el balon despues de aplicar el castigo (perspectiva de la ofensiva).
+    // ── Yardas (definicion PFF: ver docs/net_yards.md) ──────────────────────
+    // yards: lo que avanzo la jugada (stats-lib: corta en el spot foul; si un
+    //        castigo la anula conserva lo corrido y no_play=true; 0 en incompletos;
+    //        hasta la goal line en TD).
+    // net_yards: de la LOS de esta jugada a la LOS de la siguiente, desde la
+    //        perspectiva del equipo que tenia el balon. Nunca vacio.
+    const incompleta = p.play_type === 'PASS' && !['complete', 'sack', 'scramble', 'intercepted'].includes(p.pass_result)
     const startToGoal = toGoal(pos, p.field_pos) ?? p.yardline_100
+    // Jugada anulada por castigo: yards conserva lo que se corrio (no_play=true
+    // indica que no cuenta para estadisticas), como en el ejemplo del holding.
+    const voidedYards = fo?.voided && p.at ? startToGoal - toGoal(pos, p.at) : 0
+    const yardsGained = p.play_type === 'PENALTY' ? 0
+      : isScrimmage ? (fo?.voided ? (incompleta ? 0 : voidedYards) : (yds ?? (p.play_type === 'PASS' ? 0 : null)))
+      : null
     const newLos = lastFlag?.new_los || null
     const afterToGoal = newLos ? toGoal(pos, newLos) : null
-    // Total que se movio el balon por la jugada + castigo, y la parte del castigo.
-    const totalYards = afterToGoal != null && startToGoal != null ? startToGoal - afterToGoal : null
-    const ydsPenalty = flags.length && totalYards != null
-      ? totalYards - (yardsGained ?? 0) : (flags.length ? null : 0)
+    const fumble = !!lib._fumbleOccurred?.(p) || p.result === 'fumble'
+    const half = q => (q <= 2 ? 1 : q <= 4 ? 2 : `OT${q}`)
+    const nextHomeS = next ? (next.score_home ?? 0) : (g.score_home ?? 0)
+    const nextAwayS = next ? (next.score_away ?? 0) : (g.score_away ?? 0)
+    const scorer = nextHomeS > (p.score_home ?? 0) ? home : nextAwayS > (p.score_away ?? 0) ? away : null
+    const fgGood = p.play_type === 'KICK' && p.kick_type === 'field_goal' && p.fg_result === 'good'
+    const sameHalf = next && half(next.quarter) === half(p.quarter) && next.play_type !== 'PAT_TRY'
+    let net = null, netRule = null
+    if (p.play_type === 'PAT_TRY') { net = 0; netRule = 'pat' }
+    else if (fgGood) { net = 0; netRule = 'fg_bueno' }
+    else if (p.pass_result === 'intercepted' && !fo?.voided) { net = 0; netRule = 'intercepcion' }
+    else if (incompleta && !flags.length) { net = 0; netRule = 'incompleto' }
+    else if (scorer && scorer === pos && td) { net = startToGoal; netRule = 'td' }
+    else if (scorer && scorer !== pos && p.result === 'safety') { net = startToGoal - 100; netRule = 'safety' }
+    else if (scorer && scorer !== pos && td === false && !fgGood && p.play_type !== 'PAT_TRY' && (nextHomeS + nextAwayS) - ((p.score_home ?? 0) + (p.score_away ?? 0)) >= 6) {
+      // TD de la defensa (regreso de fumble/patada bloqueada): hasta donde se perdio el balon
+      const rec = p.fumble_recovered_at || p.punt_recovered_at
+      net = rec ? startToGoal - toGoal(pos, rec) : startToGoal - 100; netRule = 'td_defensa'
+    }
+    else if (sameHalf && next.field_pos) { net = startToGoal - toGoal(pos, next.field_pos); netRule = 'los_siguiente' }
+    else {
+      // Ultima jugada de la mitad: hasta donde termino esta jugada
+      const end = newLos || p.at || p.punt_fair_catch_at || p.punt_downed_at || p.punt_oob_at || p.kick_return_at || p.kicked_to
+      net = end ? startToGoal - toGoal(pos, end) : (yardsGained ?? 0); netRule = end ? 'fin_de_jugada' : 'sin_spot'
+    }
+    // Castigo: la parte de net_yards que no viene de la jugada (sin fumbles de por medio).
+    const ydsPenalty = !flags.length ? 0
+      : (!fumble && p.pass_result !== 'intercepted') ? net - (yardsGained ?? 0)
+      : (afterToGoal != null ? startToGoal - afterToGoal - (yardsGained ?? 0) : null)
+    // Patadas
+    let kickYards = null, returnYards = null
+    if (p.play_type === 'KICK' && p.kick_type === 'kickoff' || p.play_type === 'PUNT') {
+      const recv = other(pos)
+      const caught = p.play_type === 'PUNT'
+        ? (p.punt_kicked_to || p.punt_fair_catch_at || p.punt_downed_at || p.punt_oob_at)
+        : (p.kicked_to || p.kickoff_oob_at)
+      const retEnd = p.play_type === 'PUNT' ? p.punt_return_at : p.kick_return_at
+      if (caught) kickYards = startToGoal - toGoal(pos, caught)
+      else if (p.punt_result === 'touchback' || p.kickoff_result === 'touchback') kickYards = startToGoal
+      if (caught && retEnd) returnYards = toGoal(recv, caught) - toGoal(recv, retEnd)
+    }
+    if (p.play_type === 'KICK' && p.kick_type === 'field_goal') kickYards = p.kick_distance ?? null
+    // Revision: sin castigo, fumble ni patada, net_yards debe ser igual a yards.
+    // En un castigo solo, net_yards debe coincidir con la nueva LOS capturada.
+    let netCheck = null
+    if (netRule === 'los_siguiente') {
+      if (isScrimmage && !flags.length && !fumble) netCheck = net === yardsGained ? 'ok' : 'revisar'
+      else if (flags.length && afterToGoal != null && !fumble) netCheck = (startToGoal - afterToGoal) === net ? 'ok' : 'revisar'
+    }
     const drv = driveOf.get(p0.id) || {}
     const qbL = p.qbmap_launch, qbT = p.qbmap_target
     const passer = ref(p.pass_by), rusher = ref(p.rush_by ?? (p.pass_result === 'scramble' || p.pass_result === 'sack' ? p.pass_by : null))
@@ -202,9 +254,9 @@ for (const g of games) {
       // jugada
       play_type: p.play_type, play_result: p.result ?? null, pass_result: p.pass_result ?? null,
       kick_type: p.kick_type ?? null, type_text: typeText(p, td), text: formatPlay(p0),
-      yards_gained: yardsGained,
-      yds_penalty: ydsPenalty,
-      net_yards_raw: p0.net_yards ?? null,
+      yards: yardsGained, net_yards: net, net_yards_rule: netRule, net_check: netCheck,
+      yds_penalty: ydsPenalty, kick_yards: kickYards, return_yards: returnYards,
+      net_yards_db: p0.net_yards ?? null,
       scrimmage_play: isScrimmage, rush: p.play_type === 'RUSH' || ['scramble'].includes(p.pass_result),
       pass: p.play_type === 'PASS' && p.pass_result !== 'scramble',
       complete: p.pass_result === 'complete', sack: p.pass_result === 'sack',
@@ -225,7 +277,6 @@ for (const g of games) {
       penalty_foul_spot_yardline_100: lastFlag?.foul_spot ? toGoal(pos, lastFlag.foul_spot) : null,
       penalty_new_los_yardline_100: afterToGoal,
       penalty_player_name: penP.name, penalty_player_jersey: penP.jersey,
-      total_yards: flags.length ? totalYards : yardsGained,
       // jugadores
       passer_player_name: passer.name, passer_player_jersey: passer.jersey, passer_player_id: passer.id,
       rusher_player_name: rusher.name, rusher_player_jersey: rusher.jersey, rusher_player_id: rusher.id,
@@ -252,23 +303,11 @@ for (const g of games) {
     })
   })
 
-  // Revision: en una serie que sigue (misma posesion, sin anotacion ni cambio
-  // de cuarto/patada), el cambio real de yardline hasta la siguiente jugada
-  // debe ser yards_gained + yds_penalty.
-  const mine = rows.filter(r => r.game_id === g.id)
-  mine.forEach((r, i) => {
-    const n = mine[i + 1]
-    const comparable = n && r.down != null && n.down != null && n.pos_team === r.pos_team &&
-      !r.scoring_play && !r.turnover && !['PUNT', 'KICK', 'PAT_TRY'].includes(r.play_type)
-    r.los_change_next = comparable ? r.yardline_100 - n.yardline_100 : null
-    const mov = r.total_yards ?? r.yards_gained
-    r.yardas_cuadran = comparable && mov != null ? mov === r.los_change_next : null
-  })
 }
 
-const malas = rows.filter(r => r.yardas_cuadran === false)
-console.log(`Revision de yardas: ${rows.filter(r => r.yardas_cuadran === true).length} cuadran, ${malas.length} no cuadran`)
-for (const r of malas) console.log(`  NO CUADRA ${r.game_slug || r.game_id} seq ${r.seq}: jugada ${r.yards_gained} + castigo ${r.yds_penalty} vs cambio real ${r.los_change_next} | ${r.text}`)
+const malas = rows.filter(r => r.net_check === 'revisar')
+console.log(`Revision de yardas: ${rows.filter(r => r.net_check === 'ok').length} ok, ${malas.length} a revisar`)
+for (const r of malas) console.log(`  REVISAR ${r.game_slug || r.game_id} seq ${r.seq}: yards ${r.yards}, net ${r.net_yards} | ${r.text}`)
 
 // ── Salida ──────────────────────────────────────────────────────────────────
 fs.mkdirSync(OUT, { recursive: true })
