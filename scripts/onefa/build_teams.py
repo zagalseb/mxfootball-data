@@ -48,8 +48,11 @@ def validar(df: pd.DataFrame) -> list[str]:
         if dup:
             errores.append(f"Valores repetidos en {col}: {dup}")
 
+    # Equipos historicos (ya no juegan): conferencia vacia. Solo piden id y nombres.
+    activos = df["conferencia"].notna()
     for col in OBLIGATORIAS:
-        vacios = df.loc[df[col].isna(), "id"].tolist()
+        req = activos if col not in ("id", "nombre", "nombre_corto", "abreviatura") else slice(None)
+        vacios = df.loc[req].loc[lambda x: x[col].isna(), "id"].tolist()
         if vacios:
             errores.append(f"{col} vacio en: {vacios}")
 
@@ -59,8 +62,9 @@ def validar(df: pd.DataFrame) -> list[str]:
         if malos:
             errores.append(f"{col} no es hex (#RRGGBB) en: {malos}")
 
-    fuera = df.loc[
-        ~df["estadio_lat"].between(14, 33) | ~df["estadio_lng"].between(-118, -86), "id"
+    con_coord = df["estadio_lat"].notna() | df["estadio_lng"].notna()
+    fuera = df.loc[con_coord & (
+        ~df["estadio_lat"].between(14, 33) | ~df["estadio_lng"].between(-118, -86)), "id"
     ].tolist()
     if fuera:
         errores.append(f"Coordenadas fuera de Mexico en: {fuera}")

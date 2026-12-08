@@ -33,7 +33,11 @@ teams = pd.read_parquet(url)
 
 | Archivo | Contenido |
 |---|---|
-| `onefa/teams/onefa_teams.parquet` | Una fila por equipo de la ONEFA: nombres, colores, logos y estadio |
+| `onefa/teams/onefa_teams.parquet` | Una fila por equipo de la ONEFA: nombres, colores, logos y estadio. Los equipos historicos (que ya no juegan) tienen `conferencia` vacia |
+| `onefa/schedule/onefa_schedule.parquet` | Calendario y resultados desde 2018: covercero para las temporadas capturadas ahi y la Liga Mayor WIKI para las anteriores (incluye CONADEIP 2018-2019 con `league = 'CONADEIP'`) |
+| `onefa/team_seasons/onefa_team_seasons.parquet` | Liga, conferencia, nivel (1 = principal, 2 = Nacional) y grupo de cada equipo por temporada |
+| `data-raw/onefa/wiki/Liga_Mayor_WIKI.xlsx` | Fuente del historico. `scripts/onefa/import_wiki.py` la convierte en `schedule_historico.csv` y `team_seasons.csv` |
+| `data-raw/onefa/covercero_team_crosswalk.csv` | Equipos de covercero -> `id` de mxfootball |
 | `data-raw/onefa/teams.csv` | Fuente editable; de aqui se genera el parquet |
 | `scripts/onefa/build_teams.py` | Valida el CSV y genera el parquet |
 

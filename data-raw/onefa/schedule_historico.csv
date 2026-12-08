@@ -1,0 +1,872 @@
+season,league,conferencia,nivel,week,date,time,home_team_id,away_team_id,home_score,away_score,venue,neutral,notes,source_sheet
+2018,ONEFA,Liga Mayor,1,1,2018-09-07,19:00,autenticos_uanl,anahuac_mx,22,16,Gaspar Mass,,,2018 ONEFA
+2018,ONEFA,Liga Mayor,1,1,2018-11-11,10:00,pumas_cu,aguilas_ipn,31,10,Estadio 'Olìmpico CU'*,,,2018 ONEFA
+2018,ONEFA,Liga Mayor,1,1,2018-09-08,14:00,aguilas_uach,linces_uvm,24,27,Estadio 'Olìmpico Universitario',,,2018 ONEFA
+2018,ONEFA,Liga Mayor,1,2,2018-09-14,19:00,potros_uaem,autenticos_uanl,19,34,Estadio 'Juan Josafat Pichardo',,Intergrupos Blanco,2018 ONEFA
+2018,ONEFA,Liga Mayor,1,2,2018-09-15,12:00,frailes_ut,linces_uvm,13,39,Dvo. 'Venustiano Carranza',,Intergrupos Blanco,2018 ONEFA
+2018,ONEFA,Liga Mayor,1,2,2018-09-14,16:00,anahuac_qro,burros_ipn,14,36,Universidad Anàhuac Querètaro,,Intergrupos Blanco,2018 ONEFA
+2018,ONEFA,Liga Mayor,1,2,2018-09-15,12:00,pumas_cu,pumas_aca,49,0,Estadio 'Olìmpico CU',,Intergrupos Blanco,2018 ONEFA
+2018,ONEFA,Liga Mayor,1,2,2018-09-15,10:00,aguilas_ipn,toros_chapingo,60,10,Estadio 'Wilfrido Masseiu',,Intergrupos Blanco,2018 ONEFA
+2018,ONEFA,Liga Mayor,1,2,2018-09-15,18:00,anahuac_cun,anahuac_mx,17,6,Coliseo Maya,,Intergrupos Blanco,2018 ONEFA
+2018,ONEFA,Liga Mayor,1,2,2018-09-15,15:00,lobos_uadec,aguilas_uach,14,48,Campo 'UA Dgo. / Torreòn',,Intergrupos Blanco,2018 ONEFA
+2018,ONEFA,Liga Mayor,1,3,2018-09-21,19:00,linces_uvm,pumas_cu,6,20,Estadio 'Josè Ortega Martìnez',,,2018 ONEFA
+2018,ONEFA,Liga Mayor,1,3,2018-09-22,13:00,burros_ipn,autenticos_uanl,31,10,Estadio 'Wilfrido Masseiu',,,2018 ONEFA
+2018,ONEFA,Liga Mayor,1,3,2018-09-22,12:00,anahuac_mx,aguilas_uach,28,13,Campo 'La Cueva',,,2018 ONEFA
+2018,ONEFA,Liga Mayor,1,4,2018-09-28,18:00,autenticos_uanl,aguilas_ipn,27,24,Gaspar Mass,,,2018 ONEFA
+2018,ONEFA,Liga Mayor,1,4,2018-09-29,13:00,burros_ipn,linces_uvm,28,3,Estadio 'Wilfrido Masseiu',,,2018 ONEFA
+2018,ONEFA,Liga Mayor,1,4,2018-09-29,15:00,pumas_cu,aguilas_uach,26,10,Estadio 'FES Acatlàn',,,2018 ONEFA
+2018,ONEFA,Liga Mayor,1,5,2018-10-07,10:00,pumas_aca,aguilas_ipn,3,29,Estadio Joaquìn Amaro,,Intergrupos Blanco,2018 ONEFA
+2018,ONEFA,Liga Mayor,1,5,2018-10-05,19:00,linces_uvm,anahuac_cun,28,3,Estadio 'Josè Ortega Martìnez',,Intergrupos Blanco,2018 ONEFA
+2018,ONEFA,Liga Mayor,1,5,2018-10-05,19:00,autenticos_uanl,lobos_uadec,71,27,Gaspar Mass,,Intergrupos Blanco,2018 ONEFA
+2018,ONEFA,Liga Mayor,1,5,2018-10-06,11:00,toros_chapingo,pumas_cu,0,56,Palomo Ruiz Tapia,,Intergrupos Blanco,2018 ONEFA
+2018,ONEFA,Liga Mayor,1,5,2018-10-06,10:00,burros_ipn,frailes_ut,52,21,Estadio 'Wilfrido Masseiu',,Intergrupos Blanco,2018 ONEFA
+2018,ONEFA,Liga Mayor,1,5,2018-10-06,12:00,anahuac_mx,anahuac_qro,66,0,La Cueva de Leòn,,Intergrupos Blanco,2018 ONEFA
+2018,ONEFA,Liga Mayor,1,5,2018-10-06,18:00,aguilas_uach,potros_uaem,32,9,Estadio 'Olìmpico Universitario',,Intergrupos Blanco,2018 ONEFA
+2018,ONEFA,Liga Mayor,1,6,2018-10-12,19:00,linces_uvm,autenticos_uanl,13,24,Estadio 'Josè Ortega Martìnez',,,2018 ONEFA
+2018,ONEFA,Liga Mayor,1,6,2018-10-13,12:00,anahuac_mx,burros_ipn,29,36,La Cueva de Leòn,,(TE),2018 ONEFA
+2018,ONEFA,Liga Mayor,1,6,2018-10-13,10:00,aguilas_ipn,aguilas_uach,33,17,Estadio 'Wilfrido Masseiu',,,2018 ONEFA
+2018,ONEFA,Liga Mayor,1,7,2018-10-19,19:00,linces_uvm,anahuac_mx,38,30,Estadio 'Josè Ortega Martìnez',,,2018 ONEFA
+2018,ONEFA,Liga Mayor,1,7,2018-10-21,10:00,aguilas_ipn,burros_ipn,7,21,Estadio 'Ciudad de los Deportes',,,2018 ONEFA
+2018,ONEFA,Liga Mayor,1,7,2018-10-20,12:00,pumas_cu,autenticos_uanl,10,13,Estadio 'Olìmpico CU',,,2018 ONEFA
+2018,ONEFA,Liga Mayor,1,8,2018-10-26,19:00,autenticos_uanl,aguilas_uach,58,10,Gaspar Mass,,,2018 ONEFA
+2018,ONEFA,Liga Mayor,1,8,2018-10-27,12:00,anahuac_mx,aguilas_ipn,7,34,La Cueva de Leòn,,,2018 ONEFA
+2018,ONEFA,Liga Mayor,1,8,2018-10-27,10:00,burros_ipn,pumas_cu,7,33,Estadio 'Ciudad de los Deportes',,,2018 ONEFA
+2018,ONEFA,Liga Mayor,1,9,2018-11-03,12:00,anahuac_mx,pumas_cu,0,42,La Cueva de Leòn,,,2018 ONEFA
+2018,ONEFA,Liga Mayor,1,9,2018-11-03,10:00,aguilas_ipn,linces_uvm,24,20,Estadio 'Wilfrido Masseiu',,,2018 ONEFA
+2018,ONEFA,Liga Mayor,1,9,2018-11-03,18:00,aguilas_uach,burros_ipn,33,7,Estadio 'Olìmpico Universitario',,,2018 ONEFA
+2018,ONEFA,Liga Mayor,1,SF,2018-11-16,19:00,autenticos_uanl,aguilas_ipn,17,6,Gaspar Mass,,,2018 ONEFA
+2018,ONEFA,Liga Mayor,1,SF,2018-11-17,10:00,pumas_cu,burros_ipn,11,14,Estadio 'Olìmpico CU',,,2018 ONEFA
+2018,ONEFA,Liga Mayor,1,F,2018-11-23,19:00,autenticos_uanl,burros_ipn,23,20,Gaspar Mass,,,2018 ONEFA
+2018,CONADEIP,CONADEIP,,1,,,cimarrones_uabc,borregos_qro,14,19,,,,2018 CONADEIP
+2018,CONADEIP,CONADEIP,,1,,,aztecas_udlap,borregos_tol,10,21,,,,2018 CONADEIP
+2018,CONADEIP,CONADEIP,,1,,,borregos_mex,borregos_gdl,25,20,,,,2018 CONADEIP
+2018,CONADEIP,CONADEIP,,1,,,borregos_mty,borregos_pue,27,0,,,,2018 CONADEIP
+2018,CONADEIP,CONADEIP,,2,,,borregos_gdl,potros_itson,35,21,,,,2018 CONADEIP
+2018,CONADEIP,CONADEIP,,2,,,borregos_pue,zorros_cetys,48,6,,,,2018 CONADEIP
+2018,CONADEIP,CONADEIP,,2,,,borregos_qro,borregos_mty,0,62,,,,2018 CONADEIP
+2018,CONADEIP,CONADEIP,,2,,,cetys_tijuana,cimarrones_uabc,27,38,,,,2018 CONADEIP
+2018,CONADEIP,CONADEIP,,3,,,cimarrones_uabc,aztecas_udlap,0,58,,,,2018 CONADEIP
+2018,CONADEIP,CONADEIP,,3,,,zorros_cetys,borregos_mty,6,44,,,,2018 CONADEIP
+2018,CONADEIP,CONADEIP,,3,,,borregos_qro,borregos_gdl,0,63,,,,2018 CONADEIP
+2018,CONADEIP,CONADEIP,,3,,,cetys_tijuana,borregos_pue,0,75,,,,2018 CONADEIP
+2018,CONADEIP,CONADEIP,,4,,,aztecas_udlap,cetys_tijuana,71,0,,,,2018 CONADEIP
+2018,CONADEIP,CONADEIP,,4,,,borregos_tol,cimarrones_uabc,50,0,,,,2018 CONADEIP
+2018,CONADEIP,CONADEIP,,4,,,potros_itson,zorros_cetys,13,24,,,,2018 CONADEIP
+2018,CONADEIP,CONADEIP,,5,,,borregos_pue,borregos_mex,20,23,,,,2018 CONADEIP
+2018,CONADEIP,CONADEIP,,5,,,aztecas_udlap,borregos_gdl,42,7,,,,2018 CONADEIP
+2018,CONADEIP,CONADEIP,,5,,,borregos_mty,borregos_tol,3,0,,,,2018 CONADEIP
+2018,CONADEIP,CONADEIP,,5,,,borregos_qro,potros_itson,36,35,,,,2018 CONADEIP
+2018,CONADEIP,CONADEIP,,6,,,cimarrones_uabc,zorros_cetys,28,6,,,,2018 CONADEIP
+2018,CONADEIP,CONADEIP,,6,,,borregos_tol,aztecas_udlap,17,21,,,,2018 CONADEIP
+2018,CONADEIP,CONADEIP,,6,,,borregos_gdl,borregos_pue,3,17,,,,2018 CONADEIP
+2018,CONADEIP,CONADEIP,,6,,,borregos_mex,borregos_mty,17,16,,,,2018 CONADEIP
+2018,CONADEIP,CONADEIP,,6,,,cetys_tijuana,borregos_qro,35,36,,,,2018 CONADEIP
+2018,CONADEIP,CONADEIP,,7,,,zorros_cetys,borregos_qro,49,20,,,,2018 CONADEIP
+2018,CONADEIP,CONADEIP,,7,,,borregos_gdl,borregos_mex,13,37,,,,2018 CONADEIP
+2018,CONADEIP,CONADEIP,,7,,,borregos_pue,borregos_tol,10,15,,,,2018 CONADEIP
+2018,CONADEIP,CONADEIP,,7,,,borregos_mty,aztecas_udlap,10,0,,,,2018 CONADEIP
+2018,CONADEIP,CONADEIP,,7,,,potros_itson,cimarrones_uabc,45,15,,,,2018 CONADEIP
+2018,CONADEIP,CONADEIP,,8,,,cimarrones_uabc,cetys_tijuana,19,12,,,,2018 CONADEIP
+2018,CONADEIP,CONADEIP,,8,,,zorros_cetys,potros_itson,14,31,,,,2018 CONADEIP
+2018,CONADEIP,CONADEIP,,8,,,borregos_tol,borregos_mex,21,24,,,,2018 CONADEIP
+2018,CONADEIP,CONADEIP,,8,,,aztecas_udlap,borregos_pue,21,0,,,,2018 CONADEIP
+2018,CONADEIP,CONADEIP,,8,,,borregos_mty,borregos_gdl,38,0,,,,2018 CONADEIP
+2018,CONADEIP,CONADEIP,,9,,,borregos_tol,borregos_mty,9,23,,,,2018 CONADEIP
+2018,CONADEIP,CONADEIP,,9,,,zorros_cetys,cimarrones_uabc,38,10,,,,2018 CONADEIP
+2018,CONADEIP,CONADEIP,,9,,,borregos_mex,aztecas_udlap,17,49,,,,2018 CONADEIP
+2018,CONADEIP,CONADEIP,,9,,,borregos_pue,borregos_gdl,32,13,,,,2018 CONADEIP
+2018,CONADEIP,CONADEIP,,9,,,borregos_qro,cetys_tijuana,49,7,,,,2018 CONADEIP
+2018,CONADEIP,CONADEIP,,10,,,aztecas_udlap,borregos_mty,14,13,,,,2018 CONADEIP
+2018,CONADEIP,CONADEIP,,10,,,borregos_mex,borregos_pue,3,24,,,,2018 CONADEIP
+2018,CONADEIP,CONADEIP,,10,,,borregos_gdl,borregos_tol,13,76,,,,2018 CONADEIP
+2018,CONADEIP,CONADEIP,,10,,,cetys_tijuana,zorros_cetys,14,42,,,,2018 CONADEIP
+2018,CONADEIP,CONADEIP,,10,,,potros_itson,borregos_qro,13,15,,,,2018 CONADEIP
+2018,CONADEIP,CONADEIP,,11,,,cetys_tijuana,potros_itson,39,36,,,,2018 CONADEIP
+2018,CONADEIP,CONADEIP,,SF,,,aztecas_udlap,borregos_tol,21,24,,,,2018 CONADEIP
+2018,CONADEIP,CONADEIP,,SF,,,borregos_mty,borregos_mex,23,20,,,,2018 CONADEIP
+2018,CONADEIP,CONADEIP,,SF,,,zorros_cetys,cimarrones_uabc,33,13,,,,2018 CONADEIP
+2018,CONADEIP,CONADEIP,,SF,,,borregos_qro,potros_itson,14,10,,,,2018 CONADEIP
+2018,CONADEIP,CONADEIP,,F,,,borregos_mty,borregos_tol,21,28,,,,2018 CONADEIP
+2018,CONADEIP,CONADEIP,,F,,,borregos_qro,zorros_cetys,23,50,,,,2018 CONADEIP
+2019,ONEFA,Jacinto Licea,1,2,2019-09-13,19:00,potros_uaem,burros_ipn,14,28,JJ Pichardo,,,2019 ONEFA
+2019,ONEFA,Jacinto Licea,1,2,2019-09-14,09:00,aguilas_ipn,pumas_cu,7,28,Cd de los Deportes,,,2019 ONEFA
+2019,ONEFA,Jacinto Licea,1,2,2019-09-14,12:00,linces_uvm,aguilas_uach,13,0,JOM,,,2019 ONEFA
+2019,ONEFA,Jacinto Licea,1,2,2019-09-14,12:00,anahuac_mx,autenticos_uanl,29,22,La Cueva,,,2019 ONEFA
+2019,ONEFA,Jacinto Licea,1,3,2019-09-20,19:00,autenticos_uanl,burros_ipn,13,14,Gaspar Mass,,,2019 ONEFA
+2019,ONEFA,Jacinto Licea,1,3,2019-09-21,12:00,pumas_cu,linces_uvm,24,3,E.O.U.,,,2019 ONEFA
+2019,ONEFA,Jacinto Licea,1,3,2019-09-21,12:00,aguilas_ipn,potros_uaem,48,0,Wilfrido Massieu,,,2019 ONEFA
+2019,ONEFA,Jacinto Licea,1,3,2019-09-21,17:00,aguilas_uach,anahuac_mx,7,36,ITESM Campus Chih.,,,2019 ONEFA
+2019,ONEFA,Jacinto Licea,1,4,2019-09-27,19:00,linces_uvm,burros_ipn,17,21,JOM,,,2019 ONEFA
+2019,ONEFA,Jacinto Licea,1,4,2019-09-27,20:00,aguilas_uach,pumas_cu,24,45,EOU Chih.,,,2019 ONEFA
+2019,ONEFA,Jacinto Licea,1,4,2019-09-28,12:00,aguilas_ipn,autenticos_uanl,20,12,Wilfrido Massieu,,,2019 ONEFA
+2019,ONEFA,Jacinto Licea,1,4,2019-09-28,12:00,anahuac_mx,potros_uaem,38,6,La Cueva,,,2019 ONEFA
+2019,ONEFA,Jacinto Licea,1,5,2019-10-04,19:00,autenticos_uanl,potros_uaem,42,14,Gaspar Mass,,,2019 ONEFA
+2019,ONEFA,Jacinto Licea,1,5,2019-10-04,19:00,linces_uvm,aguilas_ipn,16,20,JOM,,,2019 ONEFA
+2019,ONEFA,Jacinto Licea,1,5,2019-10-05,12:00,pumas_cu,anahuac_mx,42,17,E.O.U.,,,2019 ONEFA
+2019,ONEFA,Jacinto Licea,1,5,2019-10-05,12:00,burros_ipn,aguilas_uach,56,0,Wilfrido Massieu,,,2019 ONEFA
+2019,ONEFA,Jacinto Licea,1,6,2019-10-11,19:00,linces_uvm,potros_uaem,17,13,JOM,,,2019 ONEFA
+2019,ONEFA,Jacinto Licea,1,6,2019-10-12,09:00,pumas_cu,burros_ipn,48,51,E.O.U.,,,2019 ONEFA
+2019,ONEFA,Jacinto Licea,1,6,2019-10-12,17:00,aguilas_uach,autenticos_uanl,10,24,EOU Chih.,,,2019 ONEFA
+2019,ONEFA,Jacinto Licea,1,6,2019-10-12,19:00,aguilas_ipn,anahuac_mx,31,24,Casco de Santo Tomás,,,2019 ONEFA
+2019,ONEFA,Jacinto Licea,1,7,2019-10-18,19:00,autenticos_uanl,pumas_cu,7,20,Gaspar Mass,,,2019 ONEFA
+2019,ONEFA,Jacinto Licea,1,7,2019-10-18,19:00,potros_uaem,aguilas_uach,22,21,JJ Pichardo,,,2019 ONEFA
+2019,ONEFA,Jacinto Licea,1,7,2019-10-19,12:00,anahuac_mx,linces_uvm,28,31,La Cueva,,,2019 ONEFA
+2019,ONEFA,Jacinto Licea,1,7,2019-10-19,12:00,burros_ipn,aguilas_ipn,23,16,Wilfrido Massieu,,,2019 ONEFA
+2019,ONEFA,Jacinto Licea,1,8,2019-10-25,19:00,autenticos_uanl,linces_uvm,34,23,Gaspar Mass,,,2019 ONEFA
+2019,ONEFA,Jacinto Licea,1,8,2019-10-25,19:00,potros_uaem,pumas_cu,3,30,JJ Pichardo,,,2019 ONEFA
+2019,ONEFA,Jacinto Licea,1,8,2019-10-25,18:00,aguilas_uach,aguilas_ipn,16,21,EOU Chih.,,,2019 ONEFA
+2019,ONEFA,Jacinto Licea,1,8,2019-10-26,12:00,burros_ipn,anahuac_mx,21,45,Wilfrido Massieu,,,2019 ONEFA
+2019,ONEFA,Jacinto Licea,1,SF,,,pumas_cu,aguilas_ipn,10,15,E.O.U.,,,2019 ONEFA
+2019,ONEFA,Jacinto Licea,1,SF,,,burros_ipn,anahuac_mx,31,16,Wilfrido Massieu,,,2019 ONEFA
+2019,ONEFA,Jacinto Licea,1,F,,,burros_ipn,aguilas_ipn,24,17,Cd de los Deportes,,,2019 ONEFA
+2019,ONEFA,Nacional,2,1,2019-09-07,12:00,frailes_ut,anahuac_cun,24,31,Dep. V Carranza,,,2019 ONEFA Nacional
+2019,ONEFA,Nacional,2,1,2019-09-07,13:00,lobos_buap,halcones_uv,29,27,CU BUAP,,,2019 ONEFA Nacional
+2019,ONEFA,Nacional,2,1,2019-09-07,14:00,lobos_uadec,correcaminos_uat,36,16,Jorge Castro,,,2019 ONEFA Nacional
+2019,ONEFA,Nacional,2,1,2019-09-07,16:00,leones_udg,anahuac_qro,7,34,CUCEO,,,2019 ONEFA Nacional
+2019,ONEFA,Nacional,2,1,2019-09-07,18:00,pumas_aca,toros_chapingo,19,3,FES Acatlán,,Bye: Tecos UAG,2019 ONEFA Nacional
+2019,ONEFA,Nacional,2,2,2019-09-13,,anahuac_qro,lobos_uadec,31,22,Querétaro,,,2019 ONEFA Nacional
+2019,ONEFA,Nacional,2,2,2019-09-14,18:00,tecos_uag,correcaminos_uat,19,27,3 de marzo,,,2019 ONEFA Nacional
+2019,ONEFA,Nacional,2,2,2019-09-14,18:00,pumas_aca,lobos_buap,33,16,FES Acatlán,,,2019 ONEFA Nacional
+2019,ONEFA,Nacional,2,2,2019-09-14,19:00,halcones_uv,frailes_ut,14,34,USBI Xalapa,,,2019 ONEFA Nacional
+2019,ONEFA,Nacional,2,2,2019-09-14,19:00,anahuac_cun,toros_chapingo,53,0,Coliseo Maya,,,2019 ONEFA Nacional
+2019,ONEFA,Nacional,2,3,2019-09-21,16:00,anahuac_qro,tecos_uag,24,5,Querétaro,,,2019 ONEFA Nacional
+2019,ONEFA,Nacional,2,3,2019-09-21,11:00,toros_chapingo,halcones_uv,27,0,Palomo Ruiz Tapia,,,2019 ONEFA Nacional
+2019,ONEFA,Nacional,2,3,2019-09-21,13:00,lobos_buap,frailes_ut,3,25,CU BUAP,,,2019 ONEFA Nacional
+2019,ONEFA,Nacional,2,3,2019-09-21,16:00,leones_udg,lobos_uadec,6,35,CUCEO,,,2019 ONEFA Nacional
+2019,ONEFA,Nacional,2,3,2019-09-21,19:00,anahuac_cun,pumas_aca,44,21,Coliseo Maya,,Bye: Correcaminos UAT,2019 ONEFA Nacional
+2019,ONEFA,Nacional,2,4,2019-09-28,12:00,frailes_ut,toros_chapingo,44,13,Dep. V Carranza,,,2019 ONEFA Nacional
+2019,ONEFA,Nacional,2,4,2019-09-28,13:00,lobos_buap,anahuac_cun,6,27,CU BUAP,,,2019 ONEFA Nacional
+2019,ONEFA,Nacional,2,4,2019-09-28,15:00,lobos_uadec,tecos_uag,49,29,Jorge Castro,,,2019 ONEFA Nacional
+2019,ONEFA,Nacional,2,4,2019-09-28,15:00,correcaminos_uat,leones_udg,42,0,Reynosa,,,2019 ONEFA Nacional
+2019,ONEFA,Nacional,2,4,2019-09-28,19:00,halcones_uv,pumas_aca,0,27,USBI Xalapa,,Bye: Anáhuac QRO,2019 ONEFA Nacional
+2019,ONEFA,Nacional,2,5,2019-10-05,11:00,toros_chapingo,correcaminos_uat,21,14,Palomo Ruiz Tapia,,,2019 ONEFA Nacional
+2019,ONEFA,Nacional,2,5,2019-10-05,12:00,anahuac_qro,frailes_ut,13,30,Querétaro,,,2019 ONEFA Nacional
+2019,ONEFA,Nacional,2,5,2019-10-05,18:00,tecos_uag,lobos_buap,30,13,3 de marzo,,,2019 ONEFA Nacional
+2019,ONEFA,Nacional,2,5,2019-10-05,18:00,pumas_aca,lobos_uadec,24,33,FES Acatlán,,,2019 ONEFA Nacional
+2019,ONEFA,Nacional,2,5,2019-10-05,19:00,halcones_uv,leones_udg,15,6,USBI Xalapa,,Bye: Anáhuac Cancún,2019 ONEFA Nacional
+2019,ONEFA,Nacional,2,6,2019-10-12,12:00,frailes_ut,pumas_aca,27,30,Dep. V Carranza,,,2019 ONEFA Nacional
+2019,ONEFA,Nacional,2,6,2019-10-12,13:00,lobos_buap,toros_chapingo,6,29,CU BUAP,,,2019 ONEFA Nacional
+2019,ONEFA,Nacional,2,6,2019-10-12,15:00,correcaminos_uat,anahuac_qro,40,28,Eugenio Alvizo,,,2019 ONEFA Nacional
+2019,ONEFA,Nacional,2,6,2019-10-12,18:00,leones_udg,tecos_uag,0,45,Estadio 3 de Marzo,,,2019 ONEFA Nacional
+2019,ONEFA,Nacional,2,6,2019-10-12,19:00,anahuac_cun,halcones_uv,55,6,Coliseo Maya,,Bye: Lobos UAdeC,2019 ONEFA Nacional
+2019,ONEFA,Nacional,2,7,2019-10-19,11:00,toros_chapingo,lobos_uadec,25,52,Palomo Ruiz Tapia,,,2019 ONEFA Nacional
+2019,ONEFA,Nacional,2,7,2019-10-19,12:00,frailes_ut,tecos_uag,30,24,Dep. V Carranza,,,2019 ONEFA Nacional
+2019,ONEFA,Nacional,2,7,2019-10-19,15:00,correcaminos_uat,lobos_buap,46,6,Eugenio Alvizo,,,2019 ONEFA Nacional
+2019,ONEFA,Nacional,2,7,2019-10-19,16:00,leones_udg,anahuac_cun,18,52,CUCEO,,,2019 ONEFA Nacional
+2019,ONEFA,Nacional,2,7,2019-10-19,19:00,halcones_uv,anahuac_qro,21,35,USBI Xalapa,,Bye: Pumas Acatlán,2019 ONEFA Nacional
+2019,ONEFA,Nacional,2,8,2019-10-26,11:00,toros_chapingo,leones_udg,23,0,Palomo Ruiz Tapia,,,2019 ONEFA Nacional
+2019,ONEFA,Nacional,2,8,2019-10-26,13:00,anahuac_qro,lobos_buap,28,22,Querétaro,,,2019 ONEFA Nacional
+2019,ONEFA,Nacional,2,8,2019-10-26,15:00,lobos_uadec,frailes_ut,35,0,Jorge Castro,,,2019 ONEFA Nacional
+2019,ONEFA,Nacional,2,8,2019-10-26,18:00,tecos_uag,anahuac_cun,20,31,3 de marzo,,,2019 ONEFA Nacional
+2019,ONEFA,Nacional,2,8,2019-10-26,18:00,pumas_aca,correcaminos_uat,17,18,FES Acatlán,,Bye: Halcones UV,2019 ONEFA Nacional
+2019,ONEFA,Nacional,2,SF,,,lobos_uadec,correcaminos_uat,30,20,Jorge Castro,,,2019 ONEFA Nacional
+2019,ONEFA,Nacional,2,SF,,,anahuac_cun,pumas_aca,20,13,Coliseo Maya,,,2019 ONEFA Nacional
+2019,ONEFA,Nacional,2,F,,,anahuac_cun,lobos_uadec,29,21,Coliseo Maya,,,2019 ONEFA Nacional
+2019,CONADEIP,CONADEIP,,1,,,borregos_gdl,borregos_mex,28,31,,,,2019 CONADEIP
+2019,CONADEIP,CONADEIP,,1,,,borregos_tol,aztecas_udlap,24,35,,,,2019 CONADEIP
+2019,CONADEIP,CONADEIP,,1,,,borregos_pue,borregos_mty,7,27,,,,2019 CONADEIP
+2019,CONADEIP,CONADEIP,,2,,,borregos_mty,borregos_tol,38,3,,,,2019 CONADEIP
+2019,CONADEIP,CONADEIP,,2,,,cimarrones_uabc,zorros_cetys,19,21,,,,2019 CONADEIP
+2019,CONADEIP,CONADEIP,,2,,,potros_itson,borregos_qro,31,21,,,,2019 CONADEIP
+2019,CONADEIP,CONADEIP,,2,,,borregos_gdl,borregos_pue,6,38,,,,2019 CONADEIP
+2019,CONADEIP,CONADEIP,,2,,,aztecas_udlap,borregos_mex,21,7,,,,2019 CONADEIP
+2019,CONADEIP,CONADEIP,,3,,,potros_itson,cimarrones_uabc,42,35,,,,2019 CONADEIP
+2019,CONADEIP,CONADEIP,,3,,,zorros_cetys,borregos_qro,21,14,,,,2019 CONADEIP
+2019,CONADEIP,CONADEIP,,3,,,borregos_pue,aztecas_udlap,24,26,,,,2019 CONADEIP
+2019,CONADEIP,CONADEIP,,3,,,borregos_mex,borregos_tol,16,35,,,,2019 CONADEIP
+2019,CONADEIP,CONADEIP,,3,,,borregos_mty,borregos_gdl,37,14,,,,2019 CONADEIP
+2019,CONADEIP,CONADEIP,,4,,,borregos_qro,cimarrones_uabc,41,33,,,,2019 CONADEIP
+2019,CONADEIP,CONADEIP,,4,,,zorros_cetys,potros_itson,7,13,,,,2019 CONADEIP
+2019,CONADEIP,CONADEIP,,4,,,borregos_tol,borregos_gdl,42,13,,,,2019 CONADEIP
+2019,CONADEIP,CONADEIP,,4,,,aztecas_udlap,borregos_mty,17,10,,,,2019 CONADEIP
+2019,CONADEIP,CONADEIP,,4,,,borregos_pue,borregos_mex,27,10,,,,2019 CONADEIP
+2019,CONADEIP,CONADEIP,,5,,,borregos_qro,zorros_cetys,34,28,,,,2019 CONADEIP
+2019,CONADEIP,CONADEIP,,5,,,borregos_gdl,aztecas_udlap,27,52,,,,2019 CONADEIP
+2019,CONADEIP,CONADEIP,,5,,,borregos_pue,borregos_tol,34,20,,,,2019 CONADEIP
+2019,CONADEIP,CONADEIP,,5,,,borregos_mty,borregos_mex,35,19,,,,2019 CONADEIP
+2019,CONADEIP,CONADEIP,,6,,,zorros_cetys,cimarrones_uabc,33,32,,,,2019 CONADEIP
+2019,CONADEIP,CONADEIP,,6,,,borregos_qro,potros_itson,27,26,,,,2019 CONADEIP
+2019,CONADEIP,CONADEIP,,6,,,borregos_tol,borregos_mty,13,16,,,,2019 CONADEIP
+2019,CONADEIP,CONADEIP,,6,,,aztecas_udlap,borregos_pue,24,31,,,,2019 CONADEIP
+2019,CONADEIP,CONADEIP,,6,,,borregos_mex,borregos_gdl,36,26,,,,2019 CONADEIP
+2019,CONADEIP,CONADEIP,,7,,,potros_itson,zorros_cetys,28,17,,,,2019 CONADEIP
+2019,CONADEIP,CONADEIP,,7,,,cimarrones_uabc,borregos_qro,6,7,,,,2019 CONADEIP
+2019,CONADEIP,CONADEIP,,7,,,borregos_gdl,borregos_tol,14,31,,,,2019 CONADEIP
+2019,CONADEIP,CONADEIP,,7,,,borregos_mex,aztecas_udlap,24,39,,,,2019 CONADEIP
+2019,CONADEIP,CONADEIP,,7,,,borregos_mty,borregos_pue,17,3,,,,2019 CONADEIP
+2019,CONADEIP,CONADEIP,,8,,,potros_itson,borregos_gdl,27,34,,,,2019 CONADEIP
+2019,CONADEIP,CONADEIP,,8,,,borregos_mex,borregos_mty,16,40,,,,2019 CONADEIP
+2019,CONADEIP,CONADEIP,,8,,,aztecas_udlap,borregos_tol,38,31,,,,2019 CONADEIP
+2019,CONADEIP,CONADEIP,,8,,,cimarrones_uabc,borregos_pue,6,35,,,,2019 CONADEIP
+2019,CONADEIP,CONADEIP,,9,,,cimarrones_uabc,potros_itson,14,35,,,,2019 CONADEIP
+2019,CONADEIP,CONADEIP,,9,,,borregos_pue,zorros_cetys,65,7,,,,2019 CONADEIP
+2019,CONADEIP,CONADEIP,,9,,,borregos_gdl,borregos_qro,48,0,,,,2019 CONADEIP
+2019,CONADEIP,CONADEIP,,10,,,borregos_mty,aztecas_udlap,28,22,,,,2019 CONADEIP
+2019,CONADEIP,CONADEIP,,10,,,borregos_tol,borregos_mex,21,17,,,,2019 CONADEIP
+2019,CONADEIP,CONADEIP,,SF,,,borregos_mty,borregos_tol,42,15,,,,2019 CONADEIP
+2019,CONADEIP,CONADEIP,,SF,,,aztecas_udlap,borregos_pue,28,9,,,,2019 CONADEIP
+2019,CONADEIP,CONADEIP,,F,,,potros_itson,borregos_qro,34,33,,,,2019 CONADEIP
+2019,CONADEIP,CONADEIP,,F,,,borregos_mty,aztecas_udlap,27,13,,,,2019 CONADEIP
+2021,ONEFA,14 Grandes,1,1,,,linces_uvm,anahuac_mx,10,16,JOM,False,,2021
+2021,ONEFA,14 Grandes,1,1,,,borregos_mty,pumas_aca,34,0,Estadio Banorte,False,,2021
+2021,ONEFA,14 Grandes,1,1,,,borregos_cem,borregos_pue,16,15,Estadio Borregos,False,,2021
+2021,ONEFA,14 Grandes,1,1,,,borregos_tol,potros_uaem,50,13,Congeladora,False,,2021
+2021,ONEFA,14 Grandes,1,1,,,borregos_gdl,pumas_cu,14,21,Tec Aguascalientes,True,,2021
+2021,ONEFA,14 Grandes,1,2,,,potros_uaem,autenticos_uanl,0,45,JJ Pichardo,False,,2021
+2021,ONEFA,14 Grandes,1,2,,,burros_ipn,pumas_cu,21,14,Estadio de la Ciudad de los Deportes,True,,2021
+2021,ONEFA,14 Grandes,1,2,,,anahuac_mx,aguilas_ipn,15,42,Cueva del león,False,,2021
+2021,ONEFA,14 Grandes,1,2,,,pumas_aca,borregos_cem,31,23,FES Acatlán,False,,2021
+2021,ONEFA,14 Grandes,1,2,,,borregos_pue,borregos_mty,9,30,Cráter Azul,False,,2021
+2021,ONEFA,14 Grandes,1,3,,,autenticos_uanl,borregos_tol,35,13,Gaspar Mass,False,,2021
+2021,ONEFA,14 Grandes,1,3,,,linces_uvm,borregos_mty,14,43,JOM,False,,2021
+2021,ONEFA,14 Grandes,1,3,,,borregos_cem,anahuac_mx,20,3,Estadio Borregos,False,,2021
+2021,ONEFA,14 Grandes,1,3,,,borregos_gdl,burros_ipn,22,35,Fortaleza,False,,2021
+2021,ONEFA,14 Grandes,1,3,,,pumas_aca,aguilas_ipn,22,13,Estadio Olímpico Universitario,True,,2021
+2021,ONEFA,14 Grandes,1,4,,,borregos_mty,borregos_cem,38,6,Estadio Banorte,False,,2021
+2021,ONEFA,14 Grandes,1,4,,,aguilas_ipn,linces_uvm,37,3,Wilfrido Massieu,False,,2021
+2021,ONEFA,14 Grandes,1,4,,,pumas_cu,autenticos_uanl,26,28,Estadio Olímpico Universitario,False,,2021
+2021,ONEFA,14 Grandes,1,4,,,borregos_pue,pumas_aca,0,7,Cráter Azul,False,,2021
+2021,ONEFA,14 Grandes,1,4,,,borregos_tol,borregos_gdl,28,14,Congeladora,False,,2021
+2021,ONEFA,14 Grandes,1,4,,,burros_ipn,potros_uaem,43,0,Wilfrido Massieu,False,,2021
+2021,ONEFA,14 Grandes,1,5,,,autenticos_uanl,borregos_gdl,30,3,Gaspar Mass,False,,2021
+2021,ONEFA,14 Grandes,1,5,,,linces_uvm,borregos_cem,7,13,JOM,False,,2021
+2021,ONEFA,14 Grandes,1,5,,,aguilas_ipn,borregos_mty,10,16,Wilfrido Massieu,False,,2021
+2021,ONEFA,14 Grandes,1,5,,,pumas_cu,borregos_tol,37,23,Estadio Olímpico Universitario,False,,2021
+2021,ONEFA,14 Grandes,1,5,,,anahuac_mx,borregos_pue,32,18,Cueva del León,False,,2021
+2021,ONEFA,14 Grandes,1,6,,,borregos_mty,anahuac_mx,20,4,Estadio Banorrte,False,,2021
+2021,ONEFA,14 Grandes,1,6,,,pumas_cu,borregos_cem,45,21,Estadio Olímpico Universitario,False,,2021
+2021,ONEFA,14 Grandes,1,6,,,aguilas_ipn,borregos_pue,0,20,Wilfrido Massieu,False,,2021
+2021,ONEFA,14 Grandes,1,6,,,pumas_aca,linces_uvm,34,21,FES Acatlán,False,,2021
+2021,ONEFA,14 Grandes,1,6,,,borregos_tol,burros_ipn,34,33,Congeladora,False,,2021
+2021,ONEFA,14 Grandes,1,6,,,borregos_gdl,potros_uaem,31,14,Fortaleza,False,,2021
+2021,ONEFA,14 Grandes,1,7,,,potros_uaem,pumas_cu,3,21,JJ Pichardo,False,,2021
+2021,ONEFA,14 Grandes,1,7,,,burros_ipn,autenticos_uanl,19,21,Wilfrido Massieu,False,,2021
+2021,ONEFA,14 Grandes,1,7,,,anahuac_mx,pumas_aca,10,20,Cueva del León,False,,2021
+2021,ONEFA,14 Grandes,1,7,,,borregos_cem,aguilas_ipn,16,23,Estadio Borregos,False,,2021
+2021,ONEFA,14 Grandes,1,7,,,borregos_pue,linces_uvm,23,10,Cráter Azul,False,,2021
+2021,ONEFA,Nacional,2,1,2021-10-30,14:00,correcaminos_uat,lobos_uadec,13,17,Estadio 'Eugenio Alvizo Porras',,,Nacional 2021
+2021,ONEFA,Nacional,2,1,2021-10-30,16:00,aguilas_uach,indios_uacj,19,27,Estadio 'EOU Chihuahua',,,Nacional 2021
+2021,ONEFA,Nacional,2,2,2021-11-06,11:00,lobos_uadec,borregos_qro,38,8,Jorge Castro,,,Nacional 2021
+2021,ONEFA,Nacional,2,2,2021-11-06,15:00,indios_uacj,cimarrones_uabc,34,27,Estadio UACJ,,,Nacional 2021
+2021,ONEFA,Nacional,2,2,2021-11-06,15:00,lobos_ulm,panteras_21,22,26,ULM Celaya,,,Nacional 2021
+2021,ONEFA,Nacional,2,2,2021-11-06,18:00,tecos_uag,anahuac_qro,17,35,Estadio 'Tres de Marzo',,,Nacional 2021
+2021,ONEFA,Nacional,2,3,2021-11-12,19:00,borregos_qro,correcaminos_uat,26,0,Estadio 'Borregos',,,Nacional 2021
+2021,ONEFA,Nacional,2,3,2021-11-12,19:00,cimarrones_uabc,aguilas_uach,2,20,Cimarrones Tijuana,,,Nacional 2021
+2021,ONEFA,Nacional,2,3,2021-11-12,19:30,toros_chapingo,anahuac_cun,0,53,Dvo. SME Coyoacán,,,Nacional 2021
+2021,ONEFA,Nacional,2,3,2021-11-13,14:00,redwolves_qro,buhos_ipn,2,0,Red Cave' ASU Querétaro,,,Nacional 2021
+2021,ONEFA,Nacional,2,3,2021-11-13,15:00,panteras_21,tecos_uag,13,38,Estadio 'La Fortaleza',,,Nacional 2021
+2021,ONEFA,Nacional,2,3,2021-11-13,15:30,anahuac_qro,lobos_ulm,14,0,U Anáhuac Qro.,,,Nacional 2021
+2021,ONEFA,Nacional,2,4,2021-11-19,19:00,cimarrones_uabc,lobos_uadec,3,33,Cimarrones Tijuana,,,Nacional 2021
+2021,ONEFA,Nacional,2,4,2021-11-20,14:00,correcaminos_uat,aguilas_uach,7,31,Estadio 'Eugenio Alvizo Porras',,,Nacional 2021
+2021,ONEFA,Nacional,2,4,2021-11-20,12:00,redwolves_qro,toros_chapingo,25,7,ASU Querétaro CAMPO 'Red Cave',,,Nacional 2021
+2021,ONEFA,Nacional,2,4,2021-11-20,12:00,buhos_ipn,anahuac_cun,23,20,Wilfrido Massieu,,,Nacional 2021
+2021,ONEFA,Nacional,2,4,2021-11-20,15:00,lobos_ulm,tecos_uag,0,59,ULM Celaya,,,Nacional 2021
+2021,ONEFA,Nacional,2,4,2021-11-20,15:00,anahuac_qro,panteras_21,33,14,U Anáhuac Qro.,,,Nacional 2021
+2021,ONEFA,Nacional,2,5,2021-11-27,11:00,indios_uacj,borregos_qro,0,16,Complejo Deportivo Universitario,,,Nacional 2021
+2021,ONEFA,Nacional,2,5,2021-11-27,13:00,correcaminos_uat,cimarrones_uabc,15,13,Estadio 'Eugenio Alvizo Porras',,,Nacional 2021
+2021,ONEFA,Nacional,2,5,2021-11-26,19:30,toros_chapingo,lobos_ulm,12,14,Dvo. SME Coyoacán,,,Nacional 2021
+2021,ONEFA,Nacional,2,5,2021-11-27,13:00,panteras_21,buhos_ipn,10,14,Estadio 'La Fortaleza',,,Nacional 2021
+2021,ONEFA,Nacional,2,5,2021-11-27,18:00,tecos_uag,redwolves_qro,38,6,Estadio 'Tres de Marzo',,,Nacional 2021
+2021,ONEFA,Nacional,2,5,2021-11-27,18:00,anahuac_cun,anahuac_qro,28,21,Estadio 'Coliseo Maya',,,Nacional 2021
+2021,ONEFA,Nacional,2,6,2021-12-03,19:00,borregos_qro,aguilas_uach,19,21,Estadio 'Borregos',,,Nacional 2021
+2021,ONEFA,Nacional,2,6,2021-12-04,15:00,lobos_uadec,indios_uacj,48,0,Jorge Castro,,,Nacional 2021
+2021,ONEFA,Nacional,2,6,2021-12-04,14:30,buhos_ipn,toros_chapingo,26,0,Wilfrido Massieu,,,Nacional 2021
+2021,ONEFA,Nacional,2,6,2021-12-04,18:00,anahuac_cun,redwolves_qro,29,7,Estadio 'Coliseo Maya',,,Nacional 2021
+2021,ONEFA,Nacional,2,6,2021-12-04,18:00,tecos_uag,panteras_21,38,12,Estadio 'Tres de Marzo',,,Nacional 2021
+2021,ONEFA,Nacional,2,7,2021-12-10,19:00,cimarrones_uabc,borregos_qro,12,13,Cimarrones Tijuana,,,Nacional 2021
+2021,ONEFA,Nacional,2,7,2021-12-11,15:00,indios_uacj,correcaminos_uat,50,6,Complejo Deportivo Universitario,,,Nacional 2021
+2021,ONEFA,Nacional,2,7,2021-12-11,19:00,aguilas_uach,lobos_uadec,31,34,Estadio 'EOU Chihuahua',,TE,Nacional 2021
+2021,ONEFA,Nacional,2,F,2021-12-18,15:00,lobos_uadec,borregos_qro,13,9,Jorge Castro,,,Nacional 2021
+2022,ONEFA,14 Grandes,1,1,,,potros_uaem,borregos_ccm,24,10,JJ Pichardo,False,,2022
+2022,ONEFA,14 Grandes,1,1,,,burros_ipn,borregos_cem,9,7,Wilfrido Massieu,False,,2022
+2022,ONEFA,14 Grandes,1,1,,,pumas_cu,borregos_mty,13,16,EOU 68,False,,2022
+2022,ONEFA,14 Grandes,1,1,,,anahuac_mx,linces_uvm,21,16,Cueva del León,False,,2022
+2022,ONEFA,14 Grandes,1,1,,,borregos_pue,borregos_gdl,41,7,Cráter Azul,False,,2022
+2022,ONEFA,14 Grandes,1,1,,,aztecas_udlap,aguilas_ipn,14,26,Templo del Dolor,False,,2022
+2022,ONEFA,14 Grandes,1,1,,,pumas_aca,autenticos_uanl,23,28,FES Acatlán,False,,2022
+2022,ONEFA,14 Grandes,1,2,,,autenticos_uanl,anahuac_mx,34,10,Gaspar Mass,False,,2022
+2022,ONEFA,14 Grandes,1,2,,,aguilas_ipn,borregos_gdl,26,14,Casco Sto. Tomás,False,,2022
+2022,ONEFA,14 Grandes,1,2,,,linces_uvm,pumas_aca,24,28,JOM,False,,2022
+2022,ONEFA,14 Grandes,1,2,,,borregos_cem,pumas_cu,14,21,Corral de Plástico,False,,2022
+2022,ONEFA,14 Grandes,1,2,,,borregos_pue,aztecas_udlap,24,0,Cráter Azul,False,,2022
+2022,ONEFA,14 Grandes,1,2,,,burros_ipn,borregos_mty,26,31,Wilfrido Massieu,False,,2022
+2022,ONEFA,14 Grandes,1,3,,,potros_uaem,borregos_pue,0,43,JJ Pichardo,False,,2022
+2022,ONEFA,14 Grandes,1,3,,,burros_ipn,pumas_aca,17,14,Campo Militar 1A,True,,2022
+2022,ONEFA,14 Grandes,1,3,,,anahuac_mx,pumas_cu,6,20,Cueva del León,False,,2022
+2022,ONEFA,14 Grandes,1,3,,,linces_uvm,aguilas_ipn,17,38,JOM,False,,2022
+2022,ONEFA,14 Grandes,1,3,,,borregos_cem,autenticos_uanl,13,16,Corral de Plástico,False,,2022
+2022,ONEFA,14 Grandes,1,3,,,aztecas_udlap,borregos_ccm,49,7,Templo del Dolor,False,,2022
+2022,ONEFA,14 Grandes,1,4,,,autenticos_uanl,burros_ipn,31,7,Gaspar Mass,False,,2022
+2022,ONEFA,14 Grandes,1,4,,,borregos_mty,linces_uvm,41,21,Banorte,False,,2022
+2022,ONEFA,14 Grandes,1,4,,,borregos_cem,pumas_aca,15,14,Corral de Plástico,False,,2022
+2022,ONEFA,14 Grandes,1,4,,,aztecas_udlap,anahuac_mx,26,20,Templo del Dolor,False,,2022
+2022,ONEFA,14 Grandes,1,4,,,borregos_ccm,pumas_cu,7,58,Santa Fé,False,,2022
+2022,ONEFA,14 Grandes,1,4,,,borregos_gdl,potros_uaem,17,9,Fortaleza,False,,2022
+2022,ONEFA,14 Grandes,1,5,,,borregos_cem,potros_uaem,24,7,Corral de Plástico,False,,2022
+2022,ONEFA,14 Grandes,1,5,,,borregos_mty,aguilas_ipn,30,13,Banorte,False,,2022
+2022,ONEFA,14 Grandes,1,5,,,pumas_cu,aztecas_udlap,27,7,EOU 68,False,,2022
+2022,ONEFA,14 Grandes,1,5,,,anahuac_mx,borregos_ccm,24,13,Cueva del León,False,,2022
+2022,ONEFA,14 Grandes,1,5,,,pumas_aca,borregos_gdl,38,21,Perros Negros,True,,2022
+2022,ONEFA,14 Grandes,1,5,,,borregos_pue,burros_ipn,51,0,Cráter Azul,False,,2022
+2022,ONEFA,14 Grandes,1,6,,,autenticos_uanl,borregos_pue,41,40,Gaspar Mass,False,,2022
+2022,ONEFA,14 Grandes,1,6,,,potros_uaem,pumas_aca,2,27,JJ Pichardo,False,,2022
+2022,ONEFA,14 Grandes,1,6,,,borregos_mty,aztecas_udlap,45,7,Banorte,False,,2022
+2022,ONEFA,14 Grandes,1,6,,,pumas_cu,aguilas_ipn,20,24,EOU68,False,,2022
+2022,ONEFA,14 Grandes,1,6,,,borregos_ccm,linces_uvm,39,41,Santa Fé,False,,2022
+2022,ONEFA,14 Grandes,1,6,,,borregos_gdl,borregos_cem,14,37,Fortaleza,False,,2022
+2022,ONEFA,14 Grandes,1,7,,,potros_uaem,burros_ipn,10,21,JJ Pichardo,False,,2022
+2022,ONEFA,14 Grandes,1,7,,,anahuac_mx,borregos_mty,13,28,Cueva del León,False,,2022
+2022,ONEFA,14 Grandes,1,7,,,aguilas_ipn,borregos_ccm,28,0,Wilfrido Massieu,False,,2022
+2022,ONEFA,14 Grandes,1,7,,,pumas_aca,borregos_pue,7,18,FES Acatlán,False,,2022
+2022,ONEFA,14 Grandes,1,7,,,borregos_gdl,autenticos_uanl,10,49,Fortaleza,False,,2022
+2022,ONEFA,14 Grandes,1,7,,,pumas_cu,linces_uvm,44,9,EOU68,False,,2022
+2022,ONEFA,14 Grandes,1,8,,,potros_uaem,autenticos_uanl,10,35,JJ Pichardo,False,,2022
+2022,ONEFA,14 Grandes,1,8,,,borregos_mty,borregos_ccm,31,6,Banorte,False,,2022
+2022,ONEFA,14 Grandes,1,8,,,burros_ipn,borregos_gdl,13,23,Wilfrido Massieu,False,,2022
+2022,ONEFA,14 Grandes,1,8,,,linces_uvm,aztecas_udlap,35,27,JOM,False,,2022
+2022,ONEFA,14 Grandes,1,8,,,borregos_pue,borregos_cem,7,10,Crater Azul,False,,2022
+2022,ONEFA,14 Grandes,1,8,,,aguilas_ipn,anahuac_mx,21,14,Casco Sto. Tomás,False,,2022
+2022,ONEFA,14 Grandes,1,9,,,autenticos_uanl,borregos_mty,13,6,Gaspar Mass,False,,2022
+2022,ONEFA,14 Grandes,1,9,,,linces_uvm,borregos_pue,13,40,JOM,False,,2022
+2022,ONEFA,14 Grandes,1,9,,,aguilas_ipn,burros_ipn,20,27,Wilfrido Massieu,False,,2022
+2022,ONEFA,14 Grandes,1,9,,,aztecas_udlap,borregos_cem,3,41,Templo del Dolor,False,,2022
+2022,ONEFA,14 Grandes,1,9,,,pumas_aca,pumas_cu,12,28,FES Acatlán,False,,2022
+2022,ONEFA,14 Grandes,1,9,,,borregos_gdl,anahuac_mx,38,24,Fortaleza,False,,2022
+2022,ONEFA,14 Grandes,1,9,,,borregos_ccm,potros_uaem,35,0,Santa Fé,False,,2022
+2022,ONEFA,14 Grandes,1,QF,,,autenticos_uanl,burros_ipn,28,14,Gaspar Mass,False,,2022
+2022,ONEFA,14 Grandes,1,QF,,,borregos_mty,anahuac_mx,45,0,Banorte,False,,2022
+2022,ONEFA,14 Grandes,1,QF,,,aguilas_ipn,pumas_cu,20,17,Ciudad de los Deportes,True,,2022
+2022,ONEFA,14 Grandes,1,QF,,,borregos_pue,borregos_cem,38,15,Cráter Azul,False,,2022
+2022,ONEFA,14 Grandes,1,SF,,,autenticos_uanl,aguilas_ipn,28,7,Gaspar Mass,False,,2022
+2022,ONEFA,14 Grandes,1,SF,,,borregos_mty,borregos_pue,27,7,Banorte,False,,2022
+2022,ONEFA,14 Grandes,1,F,,,autenticos_uanl,borregos_mty,30,32,Gaspar Mass,False,,2022
+2022,ONEFA,Nacional,2,1,,,potros_itson,aguilas_uach,0,50,,,,Nacional 2022
+2022,ONEFA,Nacional,2,1,,,lobos_uadec,cardinals_uiw,42,0,,,,Nacional 2022
+2022,ONEFA,Nacional,2,1,,,correcaminos_uat,borregos_qro,0,33,,,,Nacional 2022
+2022,ONEFA,Nacional,2,1,,,indios_uacj,zorros_cetys,13,18,,,,Nacional 2022
+2022,ONEFA,Nacional,2,1,,,redwolves_qro,frailes_ut,0,21,,,,Nacional 2022
+2022,ONEFA,Nacional,2,1,,,buhos_ipn,tecos_uag,20,27,,,,Nacional 2022
+2022,ONEFA,Nacional,2,1,,,lobos_ulm,anahuac_qro,3,26,,,,Nacional 2022
+2022,ONEFA,Nacional,2,1,,,halcones_uv,panteras_21,0,16,,,,Nacional 2022
+2022,ONEFA,Nacional,2,2,,,panteras_21,frailes_ut,7,17,,,,Nacional 2022
+2022,ONEFA,Nacional,2,2,,,anahuac_qro,buhos_ipn,29,23,,,,Nacional 2022
+2022,ONEFA,Nacional,2,2,,,tecos_uag,lobos_ulm,38,5,,,,Nacional 2022
+2022,ONEFA,Nacional,2,2,,,halcones_uv,toros_chapingo,6,14,,,,Nacional 2022
+2022,ONEFA,Nacional,2,2,,,zorros_cetys,potros_itson,,,,,,Nacional 2022
+2022,ONEFA,Nacional,2,2,,,cardinals_uiw,anahuac_cun,20,53,,,,Nacional 2022
+2022,ONEFA,Nacional,2,2,,,borregos_qro,lobos_uadec,21,6,,,,Nacional 2022
+2022,ONEFA,Nacional,2,2,,,aguilas_uach,cimarrones_uabc,84,7,,,,Nacional 2022
+2022,ONEFA,Nacional,2,3,,,potros_itson,indios_uacj,30,24,,,,Nacional 2022
+2022,ONEFA,Nacional,2,3,,,cimarrones_uabc,zorros_cetys,7,20,,,,Nacional 2022
+2022,ONEFA,Nacional,2,3,,,lobos_uadec,correcaminos_uat,41,0,,,,Nacional 2022
+2022,ONEFA,Nacional,2,3,,,anahuac_cun,borregos_qro,17,16,,,,Nacional 2022
+2022,ONEFA,Nacional,2,3,,,buhos_ipn,panteras_21,37,7,,,,Nacional 2022
+2022,ONEFA,Nacional,2,3,,,toros_chapingo,redwolves_qro,29,12,,,,Nacional 2022
+2022,ONEFA,Nacional,2,3,,,tecos_uag,frailes_ut,38,28,,,,Nacional 2022
+2022,ONEFA,Nacional,2,3,,,lobos_ulm,halcones_uv,3,19,,,,Nacional 2022
+2022,ONEFA,Nacional,2,4,,,cimarrones_uabc,potros_itson,37,21,,,,Nacional 2022
+2022,ONEFA,Nacional,2,4,,,borregos_qro,cardinals_uiw,51,6,,,,Nacional 2022
+2022,ONEFA,Nacional,2,4,,,correcaminos_uat,anahuac_cun,6,31,,,,Nacional 2022
+2022,ONEFA,Nacional,2,4,,,indios_uacj,aguilas_uach,6,48,,,,Nacional 2022
+2022,ONEFA,Nacional,2,4,,,toros_chapingo,anahuac_qro,24,21,,,,Nacional 2022
+2022,ONEFA,Nacional,2,4,,,redwolves_qro,lobos_ulm,10,21,,,,Nacional 2022
+2022,ONEFA,Nacional,2,4,,,frailes_ut,halcones_uv,26,14,,,,Nacional 2022
+2022,ONEFA,Nacional,2,4,,,tecos_uag,panteras_21,38,14,,,,Nacional 2022
+2022,ONEFA,Nacional,2,5,,,zorros_cetys,aguilas_uach,13,22,,,,Nacional 2022
+2022,ONEFA,Nacional,2,5,,,cardinals_uiw,correcaminos_uat,17,18,,,,Nacional 2022
+2022,ONEFA,Nacional,2,5,,,indios_uacj,cimarrones_uabc,14,15,,,,Nacional 2022
+2022,ONEFA,Nacional,2,5,,,anahuac_cun,lobos_uadec,3,21,,,,Nacional 2022
+2022,ONEFA,Nacional,2,5,,,toros_chapingo,tecos_uag,8,24,,,,Nacional 2022
+2022,ONEFA,Nacional,2,5,,,panteras_21,lobos_ulm,29,9,,,,Nacional 2022
+2022,ONEFA,Nacional,2,5,,,buhos_ipn,frailes_ut,16,7,,,,Nacional 2022
+2022,ONEFA,Nacional,2,5,,,anahuac_qro,redwolves_qro,28,7,,,,Nacional 2022
+2022,ONEFA,Nacional,2,6,,,toros_chapingo,buhos_ipn,12,43,,,,Nacional 2022
+2022,ONEFA,Nacional,2,6,,,redwolves_qro,panteras_21,10,36,,,,Nacional 2022
+2022,ONEFA,Nacional,2,6,,,frailes_ut,anahuac_qro,14,21,,,,Nacional 2022
+2022,ONEFA,Nacional,2,6,,,tecos_uag,halcones_uv,37,6,,,,Nacional 2022
+2022,ONEFA,Nacional,2,6,,,zorros_cetys,indios_uacj,26,25,,,,Nacional 2022
+2022,ONEFA,Nacional,2,6,,,lobos_uadec,borregos_qro,38,36,,,,Nacional 2022
+2022,ONEFA,Nacional,2,6,,,aguilas_uach,potros_itson,56,0,,,,Nacional 2022
+2022,ONEFA,Nacional,2,6,,,anahuac_cun,cardinals_uiw,42,22,,,,Nacional 2022
+2022,ONEFA,Nacional,2,7,,,cimarrones_uabc,aguilas_uach,14,35,,,,Nacional 2022
+2022,ONEFA,Nacional,2,7,,,potros_itson,zorros_cetys,7,14,,,,Nacional 2022
+2022,ONEFA,Nacional,2,7,,,cardinals_uiw,lobos_uadec,21,24,,,,Nacional 2022
+2022,ONEFA,Nacional,2,7,,,borregos_qro,correcaminos_uat,37,6,,,,Nacional 2022
+2022,ONEFA,Nacional,2,7,,,panteras_21,anahuac_qro,10,36,,,,Nacional 2022
+2022,ONEFA,Nacional,2,7,,,redwolves_qro,tecos_uag,0,44,,,,Nacional 2022
+2022,ONEFA,Nacional,2,7,,,lobos_ulm,toros_chapingo,13,14,,,,Nacional 2022
+2022,ONEFA,Nacional,2,7,,,halcones_uv,buhos_ipn,0,48,,,,Nacional 2022
+2022,ONEFA,Nacional,2,8,,,zorros_cetys,cimarrones_uabc,35,8,,,,Nacional 2022
+2022,ONEFA,Nacional,2,8,,,correcaminos_uat,lobos_uadec,6,42,,,,Nacional 2022
+2022,ONEFA,Nacional,2,8,,,indios_uacj,potros_itson,37,27,,,,Nacional 2022
+2022,ONEFA,Nacional,2,8,,,borregos_qro,anahuac_cun,27,14,,,,Nacional 2022
+2022,ONEFA,Nacional,2,8,,,frailes_ut,toros_chapingo,24,3,,,,Nacional 2022
+2022,ONEFA,Nacional,2,8,,,anahuac_qro,tecos_uag,7,23,,,,Nacional 2022
+2022,ONEFA,Nacional,2,8,,,lobos_ulm,buhos_ipn,10,49,,,,Nacional 2022
+2022,ONEFA,Nacional,2,8,,,halcones_uv,redwolves_qro,38,0,,,,Nacional 2022
+2022,ONEFA,Nacional,2,9,,,cimarrones_uabc,indios_uacj,21,43,,,,Nacional 2022
+2022,ONEFA,Nacional,2,9,,,cardinals_uiw,borregos_qro,19,14,,,,Nacional 2022
+2022,ONEFA,Nacional,2,9,,,aguilas_uach,zorros_cetys,26,24,,,,Nacional 2022
+2022,ONEFA,Nacional,2,9,,,anahuac_cun,correcaminos_uat,22,0,,,,Nacional 2022
+2022,ONEFA,Nacional,2,9,,,buhos_ipn,redwolves_qro,62,0,,,,Nacional 2022
+2022,ONEFA,Nacional,2,9,,,panteras_21,toros_chapingo,32,0,,,,Nacional 2022
+2022,ONEFA,Nacional,2,9,,,frailes_ut,lobos_ulm,50,13,,,,Nacional 2022
+2022,ONEFA,Nacional,2,9,,,anahuac_qro,halcones_uv,28,0,,,,Nacional 2022
+2022,ONEFA,Nacional,2,10,,,potros_itson,cimarrones_uabc,21,14,,,,Nacional 2022
+2022,ONEFA,Nacional,2,10,,,correcaminos_uat,cardinals_uiw,28,0,,,,Nacional 2022
+2022,ONEFA,Nacional,2,10,,,lobos_uadec,anahuac_cun,35,43,,,,Nacional 2022
+2022,ONEFA,Nacional,2,10,,,aguilas_uach,indios_uacj,28,4,,,,Nacional 2022
+2022,ONEFA,Nacional,2,SF,,,lobos_uadec,anahuac_cun,21,7,,,,Nacional 2022
+2022,ONEFA,Nacional,2,SF,,,aguilas_uach,zorros_cetys,22,16,,,,Nacional 2022
+2022,ONEFA,Nacional,2,SF,,,anahuac_qro,buhos_ipn,17,36,,,,Nacional 2022
+2022,ONEFA,Nacional,2,SF,,,tecos_uag,frailes_ut,7,19,,,,Nacional 2022
+2022,ONEFA,Nacional,2,F,,,aguilas_uach,lobos_uadec,24,10,,,,Nacional 2022
+2022,ONEFA,Nacional,2,F,,,buhos_ipn,frailes_ut,20,17,,,,Nacional 2022
+2023,ONEFA,14 Grandes,1,1,,,borregos_cem,borregos_pue,28,21,Corral de Plástico,False,,2023
+2023,ONEFA,14 Grandes,1,1,,,borregos_gdl,anahuac_mx,2,20,Fortaleza,False,,2023
+2023,ONEFA,14 Grandes,1,1,,,borregos_mty,autenticos_uanl,10,13,NRG Stadium,True,,2023
+2023,ONEFA,14 Grandes,1,1,,,linces_uvm,borregos_ccm,33,29,JOM,False,,2023
+2023,ONEFA,14 Grandes,1,1,,,aztecas_udlap,potros_uaem,41,7,Templo del Dolor,False,,2023
+2023,ONEFA,14 Grandes,1,1,,,aguilas_ipn,pumas_cu,42,21,Cd de los Deportes,True,,2023
+2023,ONEFA,14 Grandes,1,1,,,pumas_aca,burros_ipn,36,28,EOU 68,False,,2023
+2023,ONEFA,14 Grandes,1,2,,,autenticos_uanl,borregos_cem,17,7,Gaspar Mass,False,,2023
+2023,ONEFA,14 Grandes,1,2,,,potros_uaem,pumas_aca,21,40,JJ Pichardo,False,,2023
+2023,ONEFA,14 Grandes,1,2,,,burros_ipn,borregos_ccm,19,33,Wilfrido Massieu,False,,2023
+2023,ONEFA,14 Grandes,1,2,,,anahuac_mx,aguilas_ipn,10,27,Cueva del León,False,,2023
+2023,ONEFA,14 Grandes,1,2,,,aztecas_udlap,pumas_cu,7,20,Templo del Dolor,False,,2023
+2023,ONEFA,14 Grandes,1,2,,,borregos_pue,borregos_gdl,49,10,Cráter Azul,False,,2023
+2023,ONEFA,14 Grandes,1,3,,,borregos_gdl,aztecas_udlap,38,20,Fortaleza,False,,2023
+2023,ONEFA,14 Grandes,1,3,,,autenticos_uanl,aguilas_ipn,17,10,Gaspar Mass,False,,2023
+2023,ONEFA,14 Grandes,1,3,,,borregos_mty,borregos_pue,23,20,Banorte,False,,2023
+2023,ONEFA,14 Grandes,1,3,,,pumas_aca,linces_uvm,60,43,FES Acatlán,False,,2023
+2023,ONEFA,14 Grandes,1,3,,,borregos_ccm,potros_uaem,42,12,Disney CCM,False,,2023
+2023,ONEFA,14 Grandes,1,3,,,pumas_cu,burros_ipn,20,23,EOU,False,,2023
+2023,ONEFA,14 Grandes,1,3,,,borregos_cem,anahuac_mx,39,38,Corral de Plástico,False,,2023
+2023,ONEFA,14 Grandes,1,4,,,borregos_ccm,borregos_mty,7,31,Disney CCM,False,,2023
+2023,ONEFA,14 Grandes,1,4,,,autenticos_uanl,pumas_aca,52,21,Gaspar Mass,False,,2023
+2023,ONEFA,14 Grandes,1,4,,,potros_uaem,borregos_cem,3,32,JJ Pichardo,False,,2023
+2023,ONEFA,14 Grandes,1,4,,,burros_ipn,aztecas_udlap,37,8,Wilfrido Massieu,False,,2023
+2023,ONEFA,14 Grandes,1,4,,,pumas_cu,borregos_gdl,49,7,EOU,False,,2023
+2023,ONEFA,14 Grandes,1,4,,,aguilas_ipn,linces_uvm,37,29,Wilfrido Massieu,False,,2023
+2023,ONEFA,14 Grandes,1,5,,,borregos_gdl,borregos_mty,0,33,Fortaleza,False,,2023
+2023,ONEFA,14 Grandes,1,5,,,potros_uaem,aguilas_ipn,7,31,JJ Pichardo,False,,2023
+2023,ONEFA,14 Grandes,1,5,,,linces_uvm,autenticos_uanl,10,42,JOM,False,,2023
+2023,ONEFA,14 Grandes,1,5,,,pumas_aca,anahuac_mx,21,28,FES Acatlán,False,,2023
+2023,ONEFA,14 Grandes,1,5,,,pumas_cu,borregos_ccm,29,14,EOU,False,,2023
+2023,ONEFA,14 Grandes,1,5,,,aztecas_udlap,borregos_pue,8,34,Templo del Dolor,False,,2023
+2023,ONEFA,14 Grandes,1,6,,,borregos_ccm,aztecas_udlap,31,20,Disney CCM,False,,2023
+2023,ONEFA,14 Grandes,1,6,,,potros_uaem,linces_uvm,14,59,JJ Pichardo,False,,2023
+2023,ONEFA,14 Grandes,1,6,,,borregos_mty,burros_ipn,37,0,Banorte,False,,2023
+2023,ONEFA,14 Grandes,1,6,,,anahuac_mx,autenticos_uanl,21,31,Cueva del León,False,,2023
+2023,ONEFA,14 Grandes,1,6,,,aguilas_ipn,borregos_cem,29,26,Casco Sto. Tomás,False,,2023
+2023,ONEFA,14 Grandes,1,6,,,borregos_pue,pumas_cu,49,27,Cráter Azul,False,,2023
+2023,ONEFA,14 Grandes,1,7,,,borregos_ccm,borregos_gdl,13,3,Disney CCM,False,,2023
+2023,ONEFA,14 Grandes,1,7,,,borregos_mty,pumas_cu,41,21,Banorte,False,,2023
+2023,ONEFA,14 Grandes,1,7,,,aguilas_ipn,pumas_aca,59,57,Wilfrido Massieu,False,,2023
+2023,ONEFA,14 Grandes,1,7,,,anahuac_mx,potros_uaem,35,0,Cueva del León,False,,2023
+2023,ONEFA,14 Grandes,1,7,,,burros_ipn,borregos_pue,30,43,Wilfrido Massieu,False,,2023
+2023,ONEFA,14 Grandes,1,7,,,borregos_cem,linces_uvm,28,26,Corral de Plástico,False,,2023
+2023,ONEFA,14 Grandes,1,8,,,borregos_gdl,burros_ipn,20,27,Fortaleza,False,,2023
+2023,ONEFA,14 Grandes,1,8,,,autenticos_uanl,potros_uaem,69,14,Gaspar Mass,False,,2023
+2023,ONEFA,14 Grandes,1,8,,,pumas_aca,borregos_cem,29,27,Perros Negros,True,,2023
+2023,ONEFA,14 Grandes,1,8,,,linces_uvm,anahuac_mx,15,41,JOM,False,,2023
+2023,ONEFA,14 Grandes,1,8,,,aztecas_udlap,borregos_mty,14,42,Templo del Dolor,False,,2023
+2023,ONEFA,14 Grandes,1,8,,,borregos_pue,borregos_ccm,42,10,Cráter Azul,False,,2023
+2023,ONEFA,14 Grandes,1,9,,,linces_uvm,borregos_gdl,27,17,JOM,False,,2023
+2023,ONEFA,14 Grandes,1,9,,,borregos_cem,borregos_mty,20,37,Corral de Plástico,False,,2023
+2023,ONEFA,14 Grandes,1,9,,,burros_ipn,aguilas_ipn,10,21,Wilfrido Massieu,False,,2023
+2023,ONEFA,14 Grandes,1,9,,,anahuac_mx,aztecas_udlap,29,27,Cueva del León,False,,2023
+2023,ONEFA,14 Grandes,1,9,,,pumas_cu,pumas_aca,38,19,EOU,False,,2023
+2023,ONEFA,14 Grandes,1,9,,,borregos_pue,autenticos_uanl,42,35,Cráter Azul,False,,2023
+2023,ONEFA,14 Grandes,1,QF,,,autenticos_uanl,pumas_aca,41,7,Gaspar Mass,False,,2023
+2023,ONEFA,14 Grandes,1,QF,,,borregos_mty,borregos_ccm,49,18,Banorte,False,,2023
+2023,ONEFA,14 Grandes,1,QF,,,aguilas_ipn,anahuac_mx,24,25,Casco Sto. Tomás,False,,2023
+2023,ONEFA,14 Grandes,1,QF,,,borregos_pue,pumas_cu,14,35,Cráter Azul,False,,2023
+2023,ONEFA,14 Grandes,1,SF,,,autenticos_uanl,pumas_cu,44,16,Gaspar Mass,False,,2023
+2023,ONEFA,14 Grandes,1,SF,,,borregos_mty,anahuac_mx,59,7,Banorte,False,,2023
+2023,ONEFA,14 Grandes,1,F,,,autenticos_uanl,borregos_mty,27,31,Gaspar Mass,False,,2023
+2023,ONEFA,Nacional,2,0,,,frailes_ut,buhos_ipn,23,28,,,,Nacional 2023
+2023,ONEFA,Nacional,2,1,,,jaguares_uteci,anahuac_cun,0,24,,,,Nacional 2023
+2023,ONEFA,Nacional,2,1,,,toros_chapingo,halcones_uv,18,6,,,,Nacional 2023
+2023,ONEFA,Nacional,2,1,,,indios_uacj,redwolves_qro,31,7,,,,Nacional 2023
+2023,ONEFA,Nacional,2,1,,,potros_itson,anahuac_qro,35,28,,,,Nacional 2023
+2023,ONEFA,Nacional,2,1,,,zorros_cetys,tecos_uag,23,14,,,,Nacional 2023
+2023,ONEFA,Nacional,2,1,,,cimarrones_uabc,borregos_qro,0,20,,,,Nacional 2023
+2023,ONEFA,Nacional,2,1,,,frailes_ut,lobos_buap,33,0,,,,Nacional 2023
+2023,ONEFA,Nacional,2,1,,,lobos_uadec,cardinals_uiw,49,20,,,,Nacional 2023
+2023,ONEFA,Nacional,2,1,,,aguilas_uach,lobos_ulm,61,3,,,,Nacional 2023
+2023,ONEFA,Nacional,2,2,,,jaguares_uteci,toros_chapingo,0,19,,,,Nacional 2023
+2023,ONEFA,Nacional,2,2,,,indios_uacj,aguilas_uach,14,21,,,,Nacional 2023
+2023,ONEFA,Nacional,2,2,,,zorros_cetys,cimarrones_uabc,37,0,,,,Nacional 2023
+2023,ONEFA,Nacional,2,2,,,lobos_buap,buhos_ipn,14,35,,,,Nacional 2023
+2023,ONEFA,Nacional,2,2,,,lobos_uadec,potros_itson,35,7,,,,Nacional 2023
+2023,ONEFA,Nacional,2,2,,,halcones_uv,frailes_ut,14,19,,,,Nacional 2023
+2023,ONEFA,Nacional,2,3,,,jaguares_uteci,lobos_buap,7,14,,,,Nacional 2023
+2023,ONEFA,Nacional,2,3,,,anahuac_qro,borregos_qro,0,28,,,,Nacional 2023
+2023,ONEFA,Nacional,2,3,,,lobos_ulm,redwolves_qro,20,14,,,,Nacional 2023
+2023,ONEFA,Nacional,2,3,,,toros_chapingo,frailes_ut,21,27,,,,Nacional 2023
+2023,ONEFA,Nacional,2,3,,,potros_itson,indios_uacj,34,20,,,,Nacional 2023
+2023,ONEFA,Nacional,2,3,,,cimarrones_uabc,lobos_uadec,0,47,,,,Nacional 2023
+2023,ONEFA,Nacional,2,3,,,cardinals_uiw,tecos_uag,16,44,,,,Nacional 2023
+2023,ONEFA,Nacional,2,3,,,aguilas_uach,zorros_cetys,14,7,,,,Nacional 2023
+2023,ONEFA,Nacional,2,3,,,anahuac_cun,buhos_ipn,45,38,,,,Nacional 2023
+2023,ONEFA,Nacional,2,4,,,buhos_ipn,toros_chapingo,55,20,,,,Nacional 2023
+2023,ONEFA,Nacional,2,4,,,lobos_buap,anahuac_cun,13,50,,,,Nacional 2023
+2023,ONEFA,Nacional,2,4,,,redwolves_qro,borregos_qro,6,28,,,,Nacional 2023
+2023,ONEFA,Nacional,2,4,,,lobos_ulm,tecos_uag,8,47,,,,Nacional 2023
+2023,ONEFA,Nacional,2,4,,,anahuac_qro,cardinals_uiw,28,8,,,,Nacional 2023
+2023,ONEFA,Nacional,2,4,,,halcones_uv,jaguares_uteci,12,0,,,,Nacional 2023
+2023,ONEFA,Nacional,2,5,,,anahuac_qro,indios_uacj,21,20,,,,Nacional 2023
+2023,ONEFA,Nacional,2,5,,,lobos_buap,halcones_uv,8,13,,,,Nacional 2023
+2023,ONEFA,Nacional,2,5,,,buhos_ipn,jaguares_uteci,38,3,,,,Nacional 2023
+2023,ONEFA,Nacional,2,5,,,cardinals_uiw,aguilas_uach,6,32,,,,Nacional 2023
+2023,ONEFA,Nacional,2,5,,,redwolves_qro,potros_itson,13,14,,,,Nacional 2023
+2023,ONEFA,Nacional,2,5,,,lobos_ulm,cimarrones_uabc,14,24,,,,Nacional 2023
+2023,ONEFA,Nacional,2,5,,,borregos_qro,zorros_cetys,17,15,,,,Nacional 2023
+2023,ONEFA,Nacional,2,5,,,tecos_uag,lobos_uadec,35,38,,,,Nacional 2023
+2023,ONEFA,Nacional,2,5,,,anahuac_cun,frailes_ut,38,40,,,,Nacional 2023
+2023,ONEFA,Nacional,2,6,,,toros_chapingo,anahuac_cun,19,23,,,,Nacional 2023
+2023,ONEFA,Nacional,2,6,,,zorros_cetys,indios_uacj,18,7,,,,Nacional 2023
+2023,ONEFA,Nacional,2,6,,,cimarrones_uabc,potros_itson,16,20,,,,Nacional 2023
+2023,ONEFA,Nacional,2,6,,,frailes_ut,jaguares_uteci,35,8,,,,Nacional 2023
+2023,ONEFA,Nacional,2,6,,,cardinals_uiw,redwolves_qro,18,19,,,,Nacional 2023
+2023,ONEFA,Nacional,2,6,,,lobos_uadec,aguilas_uach,33,31,,,,Nacional 2023
+2023,ONEFA,Nacional,2,6,,,buhos_ipn,halcones_uv,21,0,,,,Nacional 2023
+2023,ONEFA,Nacional,2,6,,,borregos_qro,lobos_ulm,47,0,,,,Nacional 2023
+2023,ONEFA,Nacional,2,6,,,tecos_uag,anahuac_qro,12,7,,,,Nacional 2023
+2023,ONEFA,Nacional,2,7,,,jaguares_uteci,halcones_uv,21,13,,,,Nacional 2023
+2023,ONEFA,Nacional,2,7,,,toros_chapingo,buhos_ipn,12,14,,,,Nacional 2023
+2023,ONEFA,Nacional,2,7,,,indios_uacj,lobos_uadec,24,23,,,,Nacional 2023
+2023,ONEFA,Nacional,2,7,,,zorros_cetys,potros_itson,40,17,,,,Nacional 2023
+2023,ONEFA,Nacional,2,7,,,cardinals_uiw,borregos_qro,21,36,,,,Nacional 2023
+2023,ONEFA,Nacional,2,7,,,anahuac_qro,lobos_ulm,27,0,,,,Nacional 2023
+2023,ONEFA,Nacional,2,7,,,tecos_uag,redwolves_qro,54,0,,,,Nacional 2023
+2023,ONEFA,Nacional,2,7,,,aguilas_uach,cimarrones_uabc,65,0,,,,Nacional 2023
+2023,ONEFA,Nacional,2,7,,,anahuac_cun,lobos_buap,43,15,,,,Nacional 2023
+2023,ONEFA,Nacional,2,8,,,lobos_ulm,cardinals_uiw,15,28,,,,Nacional 2023
+2023,ONEFA,Nacional,2,8,,,potros_itson,aguilas_uach,24,21,,,,Nacional 2023
+2023,ONEFA,Nacional,2,8,,,cimarrones_uabc,indios_uacj,0,35,,,,Nacional 2023
+2023,ONEFA,Nacional,2,8,,,lobos_buap,toros_chapingo,24,25,,,,Nacional 2023
+2023,ONEFA,Nacional,2,8,,,buhos_ipn,frailes_ut,24,21,,,,Nacional 2023
+2023,ONEFA,Nacional,2,8,,,redwolves_qro,anahuac_qro,6,35,,,,Nacional 2023
+2023,ONEFA,Nacional,2,8,,,lobos_uadec,zorros_cetys,21,34,,,,Nacional 2023
+2023,ONEFA,Nacional,2,8,,,borregos_qro,tecos_uag,24,7,,,,Nacional 2023
+2023,ONEFA,Nacional,2,8,,,halcones_uv,anahuac_cun,7,36,,,,Nacional 2023
+2023,ONEFA,Nacional,2,9,,,potros_itson,lobos_uadec,22,43,,,,Nacional 2023
+2023,ONEFA,Nacional,2,9,,,cimarrones_uabc,zorros_cetys,6,28,,,,Nacional 2023
+2023,ONEFA,Nacional,2,9,,,frailes_ut,lobos_buap,35,13,,,,Nacional 2023
+2023,ONEFA,Nacional,2,9,,,redwolves_qro,lobos_ulm,29,14,,,,Nacional 2023
+2023,ONEFA,Nacional,2,9,,,borregos_qro,anahuac_qro,21,0,,,,Nacional 2023
+2023,ONEFA,Nacional,2,9,,,tecos_uag,cardinals_uiw,50,21,,,,Nacional 2023
+2023,ONEFA,Nacional,2,9,,,aguilas_uach,indios_uacj,27,0,,,,Nacional 2023
+2023,ONEFA,Nacional,2,9,,,halcones_uv,toros_chapingo,15,11,,,,Nacional 2023
+2023,ONEFA,Nacional,2,9,,,anahuac_cun,jaguares_uteci,24,0,,,,Nacional 2023
+2023,ONEFA,Nacional,2,WC,,,buhos_ipn,zorros_cetys,30,25,,,,Nacional 2023
+2023,ONEFA,Nacional,2,WC,,,aguilas_uach,tecos_uag,24,0,,,,Nacional 2023
+2023,ONEFA,Nacional,2,SF,,,borregos_qro,buhos_ipn,28,14,,,,Nacional 2023
+2023,ONEFA,Nacional,2,SF,,,anahuac_cun,aguilas_uach,28,38,,,,Nacional 2023
+2023,ONEFA,Nacional,2,F,,,borregos_qro,aguilas_uach,0,3,,,,Nacional 2023
+2024,ONEFA,14 Grandes,1,1,,,borregos_gdl,borregos_ccm,35,17,La Fortaleza,False,,2024
+2024,ONEFA,14 Grandes,1,1,,,autenticos_uanl,aztecas_udlap,28,10,Gaspar Mass,False,,2024
+2024,ONEFA,14 Grandes,1,1,,,pumas_cu,anahuac_mx,31,17,EOU 68,False,,2024
+2024,ONEFA,14 Grandes,1,1,,,linces_uvm,burros_ipn,17,7,JOM,False,,2024
+2024,ONEFA,14 Grandes,1,1,,,pumas_aca,aguilas_ipn,18,27,FES Acatlán,False,,2024
+2024,ONEFA,14 Grandes,1,1,,,borregos_pue,borregos_cem,23,7,Cráter Azul,False,,2024
+2024,ONEFA,14 Grandes,1,1,,,aguilas_uach,borregos_mty,17,53,UACH,False,,2024
+2024,ONEFA,14 Grandes,1,2,,,anahuac_mx,borregos_cem,13,9,Cueva del León,False,,2024
+2024,ONEFA,14 Grandes,1,2,,,borregos_gdl,borregos_pue,19,28,La Fortaleza,False,,2024
+2024,ONEFA,14 Grandes,1,2,,,linces_uvm,aguilas_ipn,27,14,JOM,False,,2024
+2024,ONEFA,14 Grandes,1,2,,,pumas_aca,aguilas_uach,25,22,FES Acatlán,False,,2024
+2024,ONEFA,14 Grandes,1,2,,,aztecas_udlap,borregos_ccm,21,14,Templo del Dolor,False,,2024
+2024,ONEFA,14 Grandes,1,2,,,burros_ipn,pumas_cu,22,41,Wilfrido Massieu,False,,2024
+2024,ONEFA,14 Grandes,1,3,,,borregos_gdl,pumas_aca,32,20,La Fortaleza,False,,2024
+2024,ONEFA,14 Grandes,1,3,,,borregos_cem,aztecas_udlap,42,28,Corral de Plástico,False,,2024
+2024,ONEFA,14 Grandes,1,3,,,borregos_ccm,anahuac_mx,35,38,Disney CCM,False,,2024
+2024,ONEFA,14 Grandes,1,3,,,aguilas_ipn,borregos_mty,20,36,Wilfrido Massieu,False,,2024
+2024,ONEFA,14 Grandes,1,3,,,borregos_pue,burros_ipn,31,8,Cráter Azul,False,,2024
+2024,ONEFA,14 Grandes,1,3,,,aguilas_uach,autenticos_uanl,6,42,UACH,False,,2024
+2024,ONEFA,14 Grandes,1,4,,,autenticos_uanl,borregos_gdl,41,0,Gaspar Mass,False,,2024
+2024,ONEFA,14 Grandes,1,4,,,pumas_cu,aguilas_uach,51,6,EOU 68,False,,2024
+2024,ONEFA,14 Grandes,1,4,,,borregos_mty,borregos_ccm,40,7,Banorte,False,,2024
+2024,ONEFA,14 Grandes,1,4,,,aguilas_ipn,anahuac_mx,21,17,Wilfrido Massieu,False,,2024
+2024,ONEFA,14 Grandes,1,4,,,aztecas_udlap,linces_uvm,41,36,Templo del Dolor,False,,2024
+2024,ONEFA,14 Grandes,1,4,,,burros_ipn,pumas_aca,17,14,Wilfrido Massieu,False,,2024
+2024,ONEFA,14 Grandes,1,5,,,borregos_gdl,linces_uvm,18,17,La Fortaleza,False,,2024
+2024,ONEFA,14 Grandes,1,5,,,autenticos_uanl,borregos_mty,16,34,Gaspar Mass,False,,2024
+2024,ONEFA,14 Grandes,1,5,,,anahuac_mx,borregos_pue,21,31,La Cueva del León,False,,2024
+2024,ONEFA,14 Grandes,1,5,,,borregos_cem,burros_ipn,16,0,Corral de Plástico,False,,2024
+2024,ONEFA,14 Grandes,1,5,,,pumas_aca,borregos_ccm,19,27,FES Acatlán,False,,2024
+2024,ONEFA,14 Grandes,1,5,,,aguilas_uach,aztecas_udlap,17,14,UACH,False,,2024
+2024,ONEFA,14 Grandes,1,5,,,pumas_cu,aguilas_ipn,35,10,EOU 68,False,,2024
+2024,ONEFA,14 Grandes,1,6,,,borregos_ccm,borregos_cem,6,19,Disney CCM,False,,2024
+2024,ONEFA,14 Grandes,1,6,,,autenticos_uanl,pumas_cu,31,10,Gaspar Mass,False,,2024
+2024,ONEFA,14 Grandes,1,6,,,burros_ipn,borregos_gdl,21,7,Wilfrido Massieu,False,,2024
+2024,ONEFA,14 Grandes,1,6,,,linces_uvm,borregos_mty,22,24,JOM,False,,2024
+2024,ONEFA,14 Grandes,1,6,,,borregos_pue,pumas_aca,42,10,Cráter Azul,False,,2024
+2024,ONEFA,14 Grandes,1,6,,,aztecas_udlap,anahuac_mx,34,20,Templo del Dolor,False,,2024
+2024,ONEFA,14 Grandes,1,7,,,borregos_gdl,pumas_cu,24,31,La Fortaleza,False,,2024
+2024,ONEFA,14 Grandes,1,7,,,anahuac_mx,linces_uvm,24,31,Cueva del León,False,,2024
+2024,ONEFA,14 Grandes,1,7,,,borregos_mty,borregos_cem,39,0,Estadio Banorte,False,,2024
+2024,ONEFA,14 Grandes,1,7,,,burros_ipn,autenticos_uanl,21,39,Wilfrido Massieu,False,,2024
+2024,ONEFA,14 Grandes,1,7,,,borregos_pue,aguilas_uach,52,10,Cráter Azul,False,,2024
+2024,ONEFA,14 Grandes,1,7,,,aguilas_ipn,aztecas_udlap,19,10,Wilfrido Massieu,False,,2024
+2024,ONEFA,14 Grandes,1,8,,,borregos_ccm,linces_uvm,10,27,Disney CCM,False,,2024
+2024,ONEFA,14 Grandes,1,8,,,pumas_cu,borregos_pue,8,33,EOU 68,False,,2024
+2024,ONEFA,14 Grandes,1,8,,,borregos_mty,aztecas_udlap,42,17,Banorte,False,,2024
+2024,ONEFA,14 Grandes,1,8,,,pumas_aca,autenticos_uanl,7,24,FES Acatlán,False,,2024
+2024,ONEFA,14 Grandes,1,8,,,aguilas_uach,borregos_gdl,10,13,UACH,False,,2024
+2024,ONEFA,14 Grandes,1,8,,,borregos_cem,aguilas_ipn,31,24,Corral de Plástico,False,,2024
+2024,ONEFA,14 Grandes,1,9,,,borregos_ccm,aguilas_ipn,10,31,Disney CCM,False,,2024
+2024,ONEFA,14 Grandes,1,9,,,autenticos_uanl,borregos_pue,53,28,Gaspar Mass,False,,2024
+2024,ONEFA,14 Grandes,1,9,,,borregos_mty,anahuac_mx,42,9,Banorte,False,,2024
+2024,ONEFA,14 Grandes,1,9,,,pumas_aca,pumas_cu,14,28,FES Acatlán,False,,2024
+2024,ONEFA,14 Grandes,1,9,,,burros_ipn,aguilas_uach,37,14,Wilfrido Massieu,False,,2024
+2024,ONEFA,14 Grandes,1,9,,,linces_uvm,borregos_cem,7,28,JOM,False,,2024
+2024,ONEFA,14 Grandes,1,10,,,borregos_ccm,burros_ipn,13,20,Disney CCM,False,,2024
+2024,ONEFA,14 Grandes,1,10,,,anahuac_mx,autenticos_uanl,7,34,Cueva del León,False,,2024
+2024,ONEFA,14 Grandes,1,10,,,borregos_cem,aguilas_uach,56,10,Corral de Plástico,False,,2024
+2024,ONEFA,14 Grandes,1,10,,,aguilas_ipn,borregos_gdl,43,30,Wilfrido Massieu,False,,2024
+2024,ONEFA,14 Grandes,1,10,,,aztecas_udlap,pumas_aca,31,7,Templo del Dolor,False,,2024
+2024,ONEFA,14 Grandes,1,10,,,borregos_pue,borregos_mty,10,49,Cráter Azul,False,,2024
+2024,ONEFA,14 Grandes,1,10,,,linces_uvm,pumas_cu,27,30,JOM,False,,2024
+2024,ONEFA,14 Grandes,1,QF,,,autenticos_uanl,burros_ipn,51,14,Gaspar Mass,False,,2024
+2024,ONEFA,14 Grandes,1,QF,,,borregos_mty,linces_uvm,54,17,Banorte,False,,2024
+2024,ONEFA,14 Grandes,1,QF,,,pumas_cu,borregos_cem,15,13,EOU 68,False,,2024
+2024,ONEFA,14 Grandes,1,QF,,,borregos_pue,aguilas_ipn,27,17,Cráter Azul,False,,2024
+2024,ONEFA,14 Grandes,1,SF,,,autenticos_uanl,borregos_pue,35,20,Gaspar Mass,False,,2024
+2024,ONEFA,14 Grandes,1,SF,,,borregos_mty,pumas_cu,49,9,Banorte,False,,2024
+2024,ONEFA,14 Grandes,1,F,,,borregos_mty,autenticos_uanl,24,21,Banorte,False,,2024
+2024,ONEFA,Nacional,2,0,,,redwolves_qro,cardinals_uiw,27,35,,,,Nacional 2024
+2024,ONEFA,Nacional,2,0,,,borregos_qro,potros_uaem,14,19,,,,Nacional 2024
+2024,ONEFA,Nacional,2,0,,,tecos_uag,anahuac_cun,0,21,,,,Nacional 2024
+2024,ONEFA,Nacional,2,1,,,potros_itson,anahuac_qro,27,21,,,,Nacional 2024
+2024,ONEFA,Nacional,2,1,,,potros_uaem,panteras_21,34,8,,,,Nacional 2024
+2024,ONEFA,Nacional,2,1,,,zorros_cetys,lobos_uadec,59,14,,,,Nacional 2024
+2024,ONEFA,Nacional,2,1,,,cimarrones_uabc,cardinals_uiw,49,32,,,,Nacional 2024
+2024,ONEFA,Nacional,2,1,,,buhos_ipn,frailes_ut,30,29,,,,Nacional 2024
+2024,ONEFA,Nacional,2,1,,,correcaminos_uat,lobos_ulm,7,13,,,,Nacional 2024
+2024,ONEFA,Nacional,2,1,,,indios_uacj,redwolves_qro,7,26,,,,Nacional 2024
+2024,ONEFA,Nacional,2,1,,,anahuac_cun,halcones_uv,41,7,,,,Nacional 2024
+2024,ONEFA,Nacional,2,2,,,potros_itson,correcaminos_uat,33,0,,,,Nacional 2024
+2024,ONEFA,Nacional,2,2,,,redwolves_qro,halcones_uv,15,28,,,,Nacional 2024
+2024,ONEFA,Nacional,2,2,,,lobos_uadec,buhos_ipn,35,25,,,,Nacional 2024
+2024,ONEFA,Nacional,2,2,,,potros_uaem,tecos_uag,19,15,,,,Nacional 2024
+2024,ONEFA,Nacional,2,2,,,cardinals_uiw,toros_chapingo,7,19,,,,Nacional 2024
+2024,ONEFA,Nacional,2,2,,,lobos_ulm,panteras_21,10,28,,,,Nacional 2024
+2024,ONEFA,Nacional,2,2,,,indios_uacj,cimarrones_uabc,28,27,,,,Nacional 2024
+2024,ONEFA,Nacional,2,2,,,anahuac_qro,frailes_ut,14,3,,,,Nacional 2024
+2024,ONEFA,Nacional,2,2,,,anahuac_cun,borregos_qro,28,7,,,,Nacional 2024
+2024,ONEFA,Nacional,2,3,,,potros_itson,indios_uacj,40,0,,,,Nacional 2024
+2024,ONEFA,Nacional,2,3,,,cimarrones_uabc,zorros_cetys,7,62,,,,Nacional 2024
+2024,ONEFA,Nacional,2,3,,,frailes_ut,toros_chapingo,23,9,,,,Nacional 2024
+2024,ONEFA,Nacional,2,3,,,lobos_ulm,anahuac_qro,14,27,,,,Nacional 2024
+2024,ONEFA,Nacional,2,3,,,panteras_21,buhos_ipn,14,39,,,,Nacional 2024
+2024,ONEFA,Nacional,2,3,,,halcones_uv,potros_uaem,0,31,,,,Nacional 2024
+2024,ONEFA,Nacional,2,3,,,tecos_uag,borregos_qro,14,21,,,,Nacional 2024
+2024,ONEFA,Nacional,2,4,,,anahuac_qro,redwolves_qro,28,6,,,,Nacional 2024
+2024,ONEFA,Nacional,2,4,,,lobos_uadec,lobos_ulm,41,7,,,,Nacional 2024
+2024,ONEFA,Nacional,2,4,,,cimarrones_uabc,potros_itson,6,30,,,,Nacional 2024
+2024,ONEFA,Nacional,2,4,,,correcaminos_uat,zorros_cetys,0,47,,,,Nacional 2024
+2024,ONEFA,Nacional,2,4,,,halcones_uv,buhos_ipn,7,28,,,,Nacional 2024
+2024,ONEFA,Nacional,2,4,,,potros_uaem,frailes_ut,33,17,,,,Nacional 2024
+2024,ONEFA,Nacional,2,4,,,tecos_uag,cardinals_uiw,36,20,,,,Nacional 2024
+2024,ONEFA,Nacional,2,4,,,anahuac_cun,toros_chapingo,51,15,,,,Nacional 2024
+2024,ONEFA,Nacional,2,5,,,zorros_cetys,potros_itson,42,35,,,,Nacional 2024
+2024,ONEFA,Nacional,2,5,,,toros_chapingo,halcones_uv,30,32,,,,Nacional 2024
+2024,ONEFA,Nacional,2,5,,,potros_uaem,anahuac_cun,14,19,,,,Nacional 2024
+2024,ONEFA,Nacional,2,5,,,redwolves_qro,lobos_uadec,7,37,,,,Nacional 2024
+2024,ONEFA,Nacional,2,5,,,anahuac_qro,tecos_uag,28,12,,,,Nacional 2024
+2024,ONEFA,Nacional,2,5,,,correcaminos_uat,indios_uacj,7,26,,,,Nacional 2024
+2024,ONEFA,Nacional,2,5,,,panteras_21,frailes_ut,7,14,,,,Nacional 2024
+2024,ONEFA,Nacional,2,5,,,borregos_qro,cardinals_uiw,21,25,,,,Nacional 2024
+2024,ONEFA,Nacional,2,6,,,cimarrones_uabc,correcaminos_uat,21,0,,,,Nacional 2024
+2024,ONEFA,Nacional,2,6,,,frailes_ut,anahuac_cun,14,7,,,,Nacional 2024
+2024,ONEFA,Nacional,2,6,,,cardinals_uiw,anahuac_qro,0,30,,,,Nacional 2024
+2024,ONEFA,Nacional,2,6,,,buhos_ipn,potros_uaem,29,22,,,,Nacional 2024
+2024,ONEFA,Nacional,2,6,,,borregos_qro,lobos_uadec,17,7,,,,Nacional 2024
+2024,ONEFA,Nacional,2,6,,,panteras_21,toros_chapingo,6,17,,,,Nacional 2024
+2024,ONEFA,Nacional,2,6,,,tecos_uag,lobos_ulm,29,0,,,,Nacional 2024
+2024,ONEFA,Nacional,2,6,,,indios_uacj,zorros_cetys,21,28,,,,Nacional 2024
+2024,ONEFA,Nacional,2,7,,,buhos_ipn,zorros_cetys,20,28,,,,Nacional 2024
+2024,ONEFA,Nacional,2,7,,,toros_chapingo,indios_uacj,7,28,,,,Nacional 2024
+2024,ONEFA,Nacional,2,7,,,frailes_ut,potros_itson,20,22,,,,Nacional 2024
+2024,ONEFA,Nacional,2,7,,,lobos_ulm,redwolves_qro,16,13,,,,Nacional 2024
+2024,ONEFA,Nacional,2,7,,,lobos_uadec,tecos_uag,32,26,,,,Nacional 2024
+2024,ONEFA,Nacional,2,7,,,panteras_21,cimarrones_uabc,0,34,,,,Nacional 2024
+2024,ONEFA,Nacional,2,7,,,anahuac_qro,borregos_qro,17,13,,,,Nacional 2024
+2024,ONEFA,Nacional,2,7,,,halcones_uv,correcaminos_uat,28,6,,,,Nacional 2024
+2024,ONEFA,Nacional,2,8,,,zorros_cetys,cimarrones_uabc,28,24,,,,Nacional 2024
+2024,ONEFA,Nacional,2,8,,,toros_chapingo,buhos_ipn,0,29,,,,Nacional 2024
+2024,ONEFA,Nacional,2,8,,,frailes_ut,halcones_uv,17,12,,,,Nacional 2024
+2024,ONEFA,Nacional,2,8,,,redwolves_qro,tecos_uag,6,27,,,,Nacional 2024
+2024,ONEFA,Nacional,2,8,,,cardinals_uiw,lobos_uadec,7,27,,,,Nacional 2024
+2024,ONEFA,Nacional,2,8,,,lobos_ulm,borregos_qro,0,27,,,,Nacional 2024
+2024,ONEFA,Nacional,2,8,,,indios_uacj,potros_itson,6,28,,,,Nacional 2024
+2024,ONEFA,Nacional,2,8,,,anahuac_cun,panteras_21,40,6,,,,Nacional 2024
+2024,ONEFA,Nacional,2,9,,,buhos_ipn,anahuac_cun,28,21,,,,Nacional 2024
+2024,ONEFA,Nacional,2,9,,,toros_chapingo,potros_uaem,14,27,,,,Nacional 2024
+2024,ONEFA,Nacional,2,9,,,cardinals_uiw,lobos_ulm,14,7,,,,Nacional 2024
+2024,ONEFA,Nacional,2,9,,,lobos_uadec,anahuac_qro,24,30,,,,Nacional 2024
+2024,ONEFA,Nacional,2,9,,,borregos_qro,redwolves_qro,42,0,,,,Nacional 2024
+2024,ONEFA,Nacional,2,9,,,halcones_uv,panteras_21,36,12,,,,Nacional 2024
+2024,ONEFA,Nacional,2,QF,,,anahuac_qro,borregos_qro,14,21,,,,Nacional 2024
+2024,ONEFA,Nacional,2,QF,,,zorros_cetys,potros_uaem,42,20,,,,Nacional 2024
+2024,ONEFA,Nacional,2,QF,,,buhos_ipn,lobos_uadec,28,20,,,,Nacional 2024
+2024,ONEFA,Nacional,2,QF,,,anahuac_cun,potros_itson,19,14,,,,Nacional 2024
+2024,ONEFA,Nacional,2,SF,,,buhos_ipn,anahuac_cun,28,34,,,,Nacional 2024
+2024,ONEFA,Nacional,2,SF,,,zorros_cetys,borregos_qro,28,19,,,,Nacional 2024
+2024,ONEFA,Nacional,2,F,,,zorros_cetys,anahuac_cun,24,20,,,,Nacional 2024
+2025,ONEFA,14 Grandes,1,1,2025-09-04,,borregos_ccm,borregos_pue,21,13,Disney CCM,False,,2025
+2025,ONEFA,14 Grandes,1,1,2025-09-05,,zorros_cetys,borregos_cem,23,31,La Madriguera,False,,2025
+2025,ONEFA,14 Grandes,1,1,2025-09-05,,autenticos_uanl,burros_ipn,37,12,Gaspar Mass,False,,2025
+2025,ONEFA,14 Grandes,1,1,2025-09-05,,pumas_cu,aztecas_udlap,7,17,E.O.U.,False,,2025
+2025,ONEFA,14 Grandes,1,1,2025-09-06,,linces_uvm,anahuac_mx,35,32,JOM,False,,2025
+2025,ONEFA,14 Grandes,1,1,2025-09-06,,pumas_aca,aguilas_ipn,13,10,FES Acatlán,False,,2025
+2025,ONEFA,14 Grandes,1,1,2025-09-06,,borregos_mty,borregos_gdl,44,7,Banorte,False,,2025
+2025,ONEFA,14 Grandes,1,2,2025-09-12,,borregos_ccm,borregos_gdl,20,10,Disney CCM,False,,2025
+2025,ONEFA,14 Grandes,1,2,2025-09-12,,anahuac_mx,aztecas_udlap,21,14,Cueva del León,False,,2025
+2025,ONEFA,14 Grandes,1,2,2025-09-12,,pumas_cu,autenticos_uanl,20,28,EOU 68,False,,2025
+2025,ONEFA,14 Grandes,1,2,2025-09-12,,borregos_mty,borregos_pue,27,26,Banorte,False,,2025
+2025,ONEFA,14 Grandes,1,2,2025-09-13,,burros_ipn,borregos_cem,17,14,Wilfrido Massieu,False,,2025
+2025,ONEFA,14 Grandes,1,2,2025-09-13,,aguilas_ipn,linces_uvm,30,37,Wilfrido Massieu,False,,2025
+2025,ONEFA,14 Grandes,1,3,2025-09-19,,borregos_gdl,autenticos_uanl,7,30,La Fortaleza,False,,2025
+2025,ONEFA,14 Grandes,1,3,2025-09-19,,zorros_cetys,aguilas_ipn,14,24,La Madriguera,False,,2025
+2025,ONEFA,14 Grandes,1,3,2025-09-19,,borregos_cem,pumas_aca,30,9,Corral de Plástico,False,,2025
+2025,ONEFA,14 Grandes,1,3,2025-09-20,,borregos_ccm,pumas_cu,45,41,Disney CCM,False,,2025
+2025,ONEFA,14 Grandes,1,3,2025-09-20,,aztecas_udlap,borregos_mty,12,14,Templo del Dolor,False,,2025
+2025,ONEFA,14 Grandes,1,3,2025-09-20,,borregos_pue,anahuac_mx,20,17,Cráter Azul,False,,2025
+2025,ONEFA,14 Grandes,1,4,2025-09-26,,zorros_cetys,linces_uvm,0,47,La Madriguera,False,,2025
+2025,ONEFA,14 Grandes,1,4,2025-09-26,,borregos_cem,anahuac_mx,24,17,Corral de Plástico,False,,2025
+2025,ONEFA,14 Grandes,1,4,2025-09-26,,pumas_cu,borregos_gdl,12,10,EOU 68,False,,2025
+2025,ONEFA,14 Grandes,1,4,2025-09-27,,pumas_aca,burros_ipn,23,28,FES Acatlán,False,,2025
+2025,ONEFA,14 Grandes,1,4,2025-09-27,,borregos_pue,aztecas_udlap,34,0,Cráter Azul,False,,2025
+2025,ONEFA,14 Grandes,1,4,2025-09-27,,aguilas_ipn,borregos_ccm,3,33,Wilfrido Massieu,False,,2025
+2025,ONEFA,14 Grandes,1,5,2025-10-03,,zorros_cetys,pumas_aca,24,21,La Madriguera,False,,2025
+2025,ONEFA,14 Grandes,1,5,2025-10-03,,borregos_mty,autenticos_uanl,27,24,Banorte,False,,2025
+2025,ONEFA,14 Grandes,1,5,2025-10-04,,aztecas_udlap,borregos_gdl,7,10,Templo del Dolor,False,,2025
+2025,ONEFA,14 Grandes,1,5,2025-10-04,,borregos_pue,pumas_cu,43,21,Cráter Azul,False,,2025
+2025,ONEFA,14 Grandes,1,5,2025-10-04,,aguilas_ipn,borregos_cem,21,20,Wilfrido Massieu,False,,2025
+2025,ONEFA,14 Grandes,1,5,2025-10-04,,burros_ipn,linces_uvm,36,35,Wilfrido Massieu,False,,2025
+2025,ONEFA,14 Grandes,1,6,2025-10-10,,borregos_ccm,zorros_cetys,48,14,Disney CCM,False,,2025
+2025,ONEFA,14 Grandes,1,6,2025-10-10,,anahuac_mx,pumas_aca,28,0,Cueva del León,False,,2025
+2025,ONEFA,14 Grandes,1,6,2025-10-10,,borregos_cem,borregos_pue,14,28,Corral de Plástico,False,,2025
+2025,ONEFA,14 Grandes,1,6,2025-10-10,,autenticos_uanl,linces_uvm,42,30,Gaspar Mass,False,,2025
+2025,ONEFA,14 Grandes,1,6,2025-10-10,,borregos_mty,burros_ipn,63,21,Banorte,False,,2025
+2025,ONEFA,14 Grandes,1,6,2025-10-11,,aguilas_ipn,pumas_cu,7,13,Estadio Universitario BUAP,True,,2025
+2025,ONEFA,14 Grandes,1,7,2025-10-17,,borregos_gdl,aguilas_ipn,20,3,La Fortaleza,False,,2025
+2025,ONEFA,14 Grandes,1,7,2025-10-17,,anahuac_mx,burros_ipn,23,21,Cueva del León,False,,2025
+2025,ONEFA,14 Grandes,1,7,2025-10-17,,autenticos_uanl,zorros_cetys,58,34,Gaspar Mass,False,,2025
+2025,ONEFA,14 Grandes,1,7,2025-10-18,,linces_uvm,borregos_ccm,35,27,JOM,False,,2025
+2025,ONEFA,14 Grandes,1,7,2025-10-18,,pumas_aca,borregos_mty,0,31,FES Acatlán,False,,2025
+2025,ONEFA,14 Grandes,1,7,2025-10-18,,aztecas_udlap,borregos_cem,31,28,Templo del Dolor,False,,2025
+2025,ONEFA,14 Grandes,1,8,2025-10-24,,zorros_cetys,pumas_cu,29,28,La Madriguera,False,,2025
+2025,ONEFA,14 Grandes,1,8,2025-10-24,,autenticos_uanl,borregos_ccm,36,19,Gaspar Mass,False,,2025
+2025,ONEFA,14 Grandes,1,8,2025-10-24,,borregos_mty,anahuac_mx,49,7,Banorte,False,,2025
+2025,ONEFA,14 Grandes,1,8,2025-10-25,,pumas_aca,borregos_pue,14,28,FES Acatlán,False,,2025
+2025,ONEFA,14 Grandes,1,8,2025-10-25,,linces_uvm,borregos_gdl,31,33,JOM,False,,2025
+2025,ONEFA,14 Grandes,1,8,2025-10-25,,aztecas_udlap,burros_ipn,38,17,Templo del Dolor,False,,2025
+2025,ONEFA,14 Grandes,1,9,2025-10-31,,borregos_cem,borregos_mty,31,34,Corral de Plástico,False,,2025
+2025,ONEFA,14 Grandes,1,9,2025-10-31,,borregos_gdl,zorros_cetys,49,17,La Fortaleza,False,,2025
+2025,ONEFA,14 Grandes,1,9,2025-10-31,,anahuac_mx,borregos_ccm,0,38,Cueva del León,False,,2025
+2025,ONEFA,14 Grandes,1,9,2025-10-31,,pumas_cu,linces_uvm,49,10,E.O.U.,False,,2025
+2025,ONEFA,14 Grandes,1,9,2025-11-01,,pumas_aca,aztecas_udlap,14,17,FES Acatlán,False,,2025
+2025,ONEFA,14 Grandes,1,9,2025-11-01,,aguilas_ipn,autenticos_uanl,24,27,Wilfrido Massieu,False,,2025
+2025,ONEFA,14 Grandes,1,9,2025-11-01,,burros_ipn,borregos_pue,7,42,Wilfrido Massieu,False,,2025
+2025,ONEFA,14 Grandes,1,10,2025-11-07,,borregos_cem,autenticos_uanl,14,35,Corral de Plástico,False,,2025
+2025,ONEFA,14 Grandes,1,10,2025-11-07,,anahuac_mx,aguilas_ipn,7,21,Cueva del León,False,,2025
+2025,ONEFA,14 Grandes,1,10,2025-11-07,,borregos_gdl,pumas_aca,27,0,La Fortaleza,False,,2025
+2025,ONEFA,14 Grandes,1,10,2025-11-07,,pumas_cu,borregos_mty,23,30,E.O.U.,False,,2025
+2025,ONEFA,14 Grandes,1,10,2025-11-08,,aztecas_udlap,zorros_cetys,59,20,Templo del Dolor,False,,2025
+2025,ONEFA,14 Grandes,1,10,2025-11-08,,borregos_pue,linces_uvm,35,16,Cráter Azul,False,,2025
+2025,ONEFA,14 Grandes,1,10,2025-11-08,,burros_ipn,borregos_ccm,17,31,Wilfrido Massieu,False,,2025
+2025,ONEFA,14 Grandes,1,QF,2025-11-14,,borregos_ccm,aztecas_udlap,35,34,Disney CCM,False,,2025
+2025,ONEFA,14 Grandes,1,QF,2025-11-14,,autenticos_uanl,linces_uvm,28,7,Gaspar Mass,False,,2025
+2025,ONEFA,14 Grandes,1,QF,2025-11-15,,borregos_pue,borregos_gdl,22,7,Cráter Azul,False,,2025
+2025,ONEFA,14 Grandes,1,QF,2025-11-15,,borregos_mty,aguilas_ipn,38,6,Banorte,False,,2025
+2025,ONEFA,14 Grandes,1,SF,2025-11-21,,autenticos_uanl,borregos_ccm,29,9,Gaspar Mass,False,,2025
+2025,ONEFA,14 Grandes,1,SF,2025-11-21,,borregos_mty,borregos_pue,52,34,Banorte,False,,2025
+2025,ONEFA,14 Grandes,1,F,2025-11-28,,borregos_mty,autenticos_uanl,30,33,Banorte,False,,2025
+2025,ONEFA,Nacional,2,0,,,correcaminos_uat,lobos_uadec,0,28,,,,Nacional 2025
+2025,ONEFA,Nacional,2,0,,,potros_uaem,borregos_qro,13,34,,,,Nacional 2025
+2025,ONEFA,Nacional,2,0,,,cardinals_uiw,redwolves_qro,34,27,,,,Nacional 2025
+2025,ONEFA,Nacional,2,0,,,indios_uacj,toros_chapingo,28,3,,,,Nacional 2025
+2025,ONEFA,Nacional,2,0,,,anahuac_cun,tecos_uag,35,9,,,,Nacional 2025
+2025,ONEFA,Nacional,2,1,,,redwolves_qro,indios_uacj,21,28,,,,Nacional 2025
+2025,ONEFA,Nacional,2,1,,,lobos_uadec,aguilas_uach,21,28,,,,Nacional 2025
+2025,ONEFA,Nacional,2,1,,,cardinals_uiw,cimarrones_uabc,23,30,,,,Nacional 2025
+2025,ONEFA,Nacional,2,1,,,frailes_ut,buhos_ipn,15,20,,,,Nacional 2025
+2025,ONEFA,Nacional,2,1,,,anahuac_qro,potros_itson,28,26,,,,Nacional 2025
+2025,ONEFA,Nacional,2,1,,,lobos_ulm,correcaminos_uat,26,7,,,,Nacional 2025
+2025,ONEFA,Nacional,2,1,,,panteras_21,potros_uaem,0,28,,,,Nacional 2025
+2025,ONEFA,Nacional,2,1,,,halcones_uv,anahuac_cun,0,35,,,,Nacional 2025
+2025,ONEFA,Nacional,2,2,,,tecos_uag,potros_uaem,10,9,,,,Nacional 2025
+2025,ONEFA,Nacional,2,2,,,cimarrones_uabc,indios_uacj,26,33,,,,Nacional 2025
+2025,ONEFA,Nacional,2,2,,,toros_chapingo,cardinals_uiw,18,7,,,,Nacional 2025
+2025,ONEFA,Nacional,2,2,,,frailes_ut,anahuac_qro,38,45,,,,Nacional 2025
+2025,ONEFA,Nacional,2,2,,,correcaminos_uat,potros_itson,0,36,,,,Nacional 2025
+2025,ONEFA,Nacional,2,2,,,buhos_ipn,lobos_uadec,20,13,,,,Nacional 2025
+2025,ONEFA,Nacional,2,2,,,panteras_21,lobos_ulm,0,26,,,,Nacional 2025
+2025,ONEFA,Nacional,2,2,,,borregos_qro,anahuac_cun,21,33,,,,Nacional 2025
+2025,ONEFA,Nacional,2,2,,,halcones_uv,redwolves_qro,19,20,,,,Nacional 2025
+2025,ONEFA,Nacional,2,3,,,anahuac_qro,lobos_ulm,31,7,,,,Nacional 2025
+2025,ONEFA,Nacional,2,3,,,potros_itson,cimarrones_uabc,42,10,,,,Nacional 2025
+2025,ONEFA,Nacional,2,3,,,potros_uaem,halcones_uv,38,7,,,,Nacional 2025
+2025,ONEFA,Nacional,2,3,,,toros_chapingo,frailes_ut,7,19,,,,Nacional 2025
+2025,ONEFA,Nacional,2,3,,,buhos_ipn,panteras_21,35,7,,,,Nacional 2025
+2025,ONEFA,Nacional,2,3,,,borregos_qro,tecos_uag,21,14,,,,Nacional 2025
+2025,ONEFA,Nacional,2,3,,,aguilas_uach,correcaminos_uat,66,6,,,,Nacional 2025
+2025,ONEFA,Nacional,2,4,,,tecos_uag,anahuac_qro,10,0,,,,Nacional 2025
+2025,ONEFA,Nacional,2,4,,,potros_uaem,buhos_ipn,27,30,,,,Nacional 2025
+2025,ONEFA,Nacional,2,4,,,toros_chapingo,panteras_21,14,13,,,,Nacional 2025
+2025,ONEFA,Nacional,2,4,,,cardinals_uiw,borregos_qro,36,33,,,,Nacional 2025
+2025,ONEFA,Nacional,2,4,,,correcaminos_uat,cimarrones_uabc,0,14,,,,Nacional 2025
+2025,ONEFA,Nacional,2,4,,,lobos_uadec,frailes_ut,14,21,,,,Nacional 2025
+2025,ONEFA,Nacional,2,4,,,aguilas_uach,indios_uacj,45,13,,,,Nacional 2025
+2025,ONEFA,Nacional,2,4,,,anahuac_cun,redwolves_qro,70,0,,,,Nacional 2025
+2025,ONEFA,Nacional,2,5,,,anahuac_qro,cardinals_uiw,35,18,,,,Nacional 2025
+2025,ONEFA,Nacional,2,5,,,lobos_uadec,borregos_qro,7,17,,,,Nacional 2025
+2025,ONEFA,Nacional,2,5,,,lobos_ulm,tecos_uag,13,38,,,,Nacional 2025
+2025,ONEFA,Nacional,2,5,,,indios_uacj,correcaminos_uat,31,14,,,,Nacional 2025
+2025,ONEFA,Nacional,2,5,,,panteras_21,anahuac_cun,2,42,,,,Nacional 2025
+2025,ONEFA,Nacional,2,5,,,buhos_ipn,toros_chapingo,34,0,,,,Nacional 2025
+2025,ONEFA,Nacional,2,5,,,halcones_uv,frailes_ut,0,6,,,,Nacional 2025
+2025,ONEFA,Nacional,2,5,,,potros_itson,aguilas_uach,14,35,,,,Nacional 2025
+2025,ONEFA,Nacional,2,6,,,redwolves_qro,anahuac_qro,3,30,,,,Nacional 2025
+2025,ONEFA,Nacional,2,6,,,frailes_ut,potros_uaem,10,13,,,,Nacional 2025
+2025,ONEFA,Nacional,2,6,,,toros_chapingo,anahuac_cun,7,22,,,,Nacional 2025
+2025,ONEFA,Nacional,2,6,,,cardinals_uiw,tecos_uag,14,21,,,,Nacional 2025
+2025,ONEFA,Nacional,2,6,,,buhos_ipn,halcones_uv,49,0,,,,Nacional 2025
+2025,ONEFA,Nacional,2,6,,,lobos_ulm,lobos_uadec,14,35,,,,Nacional 2025
+2025,ONEFA,Nacional,2,6,,,indios_uacj,potros_itson,2,7,,,,Nacional 2025
+2025,ONEFA,Nacional,2,6,,,aguilas_uach,cimarrones_uabc,45,0,,,,Nacional 2025
+2025,ONEFA,Nacional,2,7,,,redwolves_qro,lobos_ulm,22,32,,,,Nacional 2025
+2025,ONEFA,Nacional,2,7,,,tecos_uag,lobos_uadec,17,15,,,,Nacional 2025
+2025,ONEFA,Nacional,2,7,,,cimarrones_uabc,panteras_21,27,14,,,,Nacional 2025
+2025,ONEFA,Nacional,2,7,,,borregos_qro,anahuac_qro,24,21,,,,Nacional 2025
+2025,ONEFA,Nacional,2,7,,,correcaminos_uat,halcones_uv,42,17,,,,Nacional 2025
+2025,ONEFA,Nacional,2,7,,,potros_itson,frailes_ut,48,6,,,,Nacional 2025
+2025,ONEFA,Nacional,2,7,,,aguilas_uach,buhos_ipn,28,21,,,,Nacional 2025
+2025,ONEFA,Nacional,2,8,,,potros_itson,indios_uacj,42,7,,,,Nacional 2025
+2025,ONEFA,Nacional,2,8,,,lobos_uadec,cardinals_uiw,28,22,,,,Nacional 2025
+2025,ONEFA,Nacional,2,8,,,tecos_uag,redwolves_qro,35,0,,,,Nacional 2025
+2025,ONEFA,Nacional,2,8,,,borregos_qro,lobos_ulm,35,0,,,,Nacional 2025
+2025,ONEFA,Nacional,2,8,,,frailes_ut,panteras_21,38,0,,,,Nacional 2025
+2025,ONEFA,Nacional,2,8,,,halcones_uv,toros_chapingo,13,16,,,,Nacional 2025
+2025,ONEFA,Nacional,2,8,,,anahuac_cun,potros_uaem,57,14,,,,Nacional 2025
+2025,ONEFA,Nacional,2,8,,,cimarrones_uabc,aguilas_uach,24,34,,,,Nacional 2025
+2025,ONEFA,Nacional,2,9,,,redwolves_qro,borregos_qro,0,33,,,,Nacional 2025
+2025,ONEFA,Nacional,2,9,,,potros_uaem,toros_chapingo,29,0,,,,Nacional 2025
+2025,ONEFA,Nacional,2,9,,,cimarrones_uabc,potros_itson,14,22,,,,Nacional 2025
+2025,ONEFA,Nacional,2,9,,,tecos_uag,correcaminos_uat,42,10,,,,Nacional 2025
+2025,ONEFA,Nacional,2,9,,,indios_uacj,aguilas_uach,14,21,,,,Nacional 2025
+2025,ONEFA,Nacional,2,9,,,lobos_ulm,cardinals_uiw,15,26,,,,Nacional 2025
+2025,ONEFA,Nacional,2,9,,,anahuac_qro,lobos_uadec,7,14,,,,Nacional 2025
+2025,ONEFA,Nacional,2,9,,,panteras_21,halcones_uv,7,0,,,,Nacional 2025
+2025,ONEFA,Nacional,2,9,,,anahuac_cun,buhos_ipn,28,27,,,,Nacional 2025
+2025,ONEFA,Nacional,2,QF,,,borregos_qro,buhos_ipn,35,3,,,,Nacional 2025
+2025,ONEFA,Nacional,2,QF,,,potros_itson,tecos_uag,37,20,,,,Nacional 2025
+2025,ONEFA,Nacional,2,QF,,,anahuac_cun,potros_uaem,35,22,,,,Nacional 2025
+2025,ONEFA,Nacional,2,QF,,,aguilas_uach,anahuac_qro,31,20,,,,Nacional 2025
+2025,ONEFA,Nacional,2,SF,,,anahuac_cun,potros_itson,29,16,,,,Nacional 2025
+2025,ONEFA,Nacional,2,SF,,,aguilas_uach,borregos_qro,13,10,,,,Nacional 2025
+2025,ONEFA,Nacional,2,F,,,anahuac_cun,aguilas_uach,17,14,,,,Nacional 2025

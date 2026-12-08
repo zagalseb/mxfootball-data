@@ -1,0 +1,214 @@
+season,team_id,league,conferencia,nivel,grupo
+2018,anahuac_cun,ONEFA,Liga Mayor,1,Blanca
+2018,anahuac_qro,ONEFA,Liga Mayor,1,Blanca
+2018,frailes_ut,ONEFA,Liga Mayor,1,Blanca
+2018,lobos_uadec,ONEFA,Liga Mayor,1,Blanca
+2018,potros_uaem,ONEFA,Liga Mayor,1,Blanca
+2018,pumas_aca,ONEFA,Liga Mayor,1,Blanca
+2018,toros_chapingo,ONEFA,Liga Mayor,1,Blanca
+2018,aguilas_ipn,ONEFA,Liga Mayor,1,Verde
+2018,aguilas_uach,ONEFA,Liga Mayor,1,Verde
+2018,anahuac_mx,ONEFA,Liga Mayor,1,Verde
+2018,autenticos_uanl,ONEFA,Liga Mayor,1,Verde
+2018,burros_ipn,ONEFA,Liga Mayor,1,Verde
+2018,linces_uvm,ONEFA,Liga Mayor,1,Verde
+2018,pumas_cu,ONEFA,Liga Mayor,1,Verde
+2018,aztecas_udlap,CONADEIP,CONADEIP,,Independencia
+2018,borregos_gdl,CONADEIP,CONADEIP,,Independencia
+2018,borregos_mex,CONADEIP,CONADEIP,,Independencia
+2018,borregos_mty,CONADEIP,CONADEIP,,Independencia
+2018,borregos_pue,CONADEIP,CONADEIP,,Independencia
+2018,borregos_tol,CONADEIP,CONADEIP,,Independencia
+2018,borregos_qro,CONADEIP,CONADEIP,,Libertad
+2018,cetys_tijuana,CONADEIP,CONADEIP,,Libertad
+2018,cimarrones_uabc,CONADEIP,CONADEIP,,Libertad
+2018,potros_itson,CONADEIP,CONADEIP,,Libertad
+2018,zorros_cetys,CONADEIP,CONADEIP,,Libertad
+2019,aguilas_ipn,ONEFA,Jacinto Licea,1,Jacinto Licea
+2019,aguilas_uach,ONEFA,Jacinto Licea,1,Jacinto Licea
+2019,anahuac_mx,ONEFA,Jacinto Licea,1,Jacinto Licea
+2019,autenticos_uanl,ONEFA,Jacinto Licea,1,Jacinto Licea
+2019,burros_ipn,ONEFA,Jacinto Licea,1,Jacinto Licea
+2019,linces_uvm,ONEFA,Jacinto Licea,1,Jacinto Licea
+2019,potros_uaem,ONEFA,Jacinto Licea,1,Jacinto Licea
+2019,pumas_cu,ONEFA,Jacinto Licea,1,Jacinto Licea
+2019,anahuac_qro,ONEFA,Nacional,2,Norte
+2019,correcaminos_uat,ONEFA,Nacional,2,Norte
+2019,leones_udg,ONEFA,Nacional,2,Norte
+2019,lobos_uadec,ONEFA,Nacional,2,Norte
+2019,tecos_uag,ONEFA,Nacional,2,Norte
+2019,anahuac_cun,ONEFA,Nacional,2,Sur
+2019,frailes_ut,ONEFA,Nacional,2,Sur
+2019,halcones_uv,ONEFA,Nacional,2,Sur
+2019,lobos_buap,ONEFA,Nacional,2,Sur
+2019,pumas_aca,ONEFA,Nacional,2,Sur
+2019,toros_chapingo,ONEFA,Nacional,2,Sur
+2019,aztecas_udlap,CONADEIP,CONADEIP,,Independencia
+2019,borregos_gdl,CONADEIP,CONADEIP,,Independencia
+2019,borregos_mex,CONADEIP,CONADEIP,,Independencia
+2019,borregos_mty,CONADEIP,CONADEIP,,Independencia
+2019,borregos_pue,CONADEIP,CONADEIP,,Independencia
+2019,borregos_tol,CONADEIP,CONADEIP,,Independencia
+2019,borregos_qro,CONADEIP,CONADEIP,,Libertad
+2019,cimarrones_uabc,CONADEIP,CONADEIP,,Libertad
+2019,potros_itson,CONADEIP,CONADEIP,,Libertad
+2019,zorros_cetys,CONADEIP,CONADEIP,,Libertad
+2021,aguilas_ipn,ONEFA,14 Grandes,1,Rojo
+2021,anahuac_mx,ONEFA,14 Grandes,1,Rojo
+2021,borregos_cem,ONEFA,14 Grandes,1,Rojo
+2021,borregos_mty,ONEFA,14 Grandes,1,Rojo
+2021,borregos_pue,ONEFA,14 Grandes,1,Rojo
+2021,linces_uvm,ONEFA,14 Grandes,1,Rojo
+2021,pumas_aca,ONEFA,14 Grandes,1,Rojo
+2021,autenticos_uanl,ONEFA,14 Grandes,1,Verde
+2021,borregos_gdl,ONEFA,14 Grandes,1,Verde
+2021,borregos_tol,ONEFA,14 Grandes,1,Verde
+2021,burros_ipn,ONEFA,14 Grandes,1,Verde
+2021,potros_uaem,ONEFA,14 Grandes,1,Verde
+2021,pumas_cu,ONEFA,14 Grandes,1,Verde
+2021,anahuac_cun,ONEFA,Nacional,2,Centro-Sur 1
+2021,buhos_ipn,ONEFA,Nacional,2,Centro-Sur 1
+2021,redwolves_qro,ONEFA,Nacional,2,Centro-Sur 1
+2021,toros_chapingo,ONEFA,Nacional,2,Centro-Sur 1
+2021,anahuac_qro,ONEFA,Nacional,2,Centro-Sur 2
+2021,lobos_ulm,ONEFA,Nacional,2,Centro-Sur 2
+2021,panteras_21,ONEFA,Nacional,2,Centro-Sur 2
+2021,tecos_uag,ONEFA,Nacional,2,Centro-Sur 2
+2021,aguilas_uach,ONEFA,Nacional,2,Norte
+2021,borregos_qro,ONEFA,Nacional,2,Norte
+2021,cimarrones_uabc,ONEFA,Nacional,2,Norte
+2021,correcaminos_uat,ONEFA,Nacional,2,Norte
+2021,indios_uacj,ONEFA,Nacional,2,Norte
+2021,lobos_uadec,ONEFA,Nacional,2,Norte
+2022,autenticos_uanl,ONEFA,14 Grandes,1,Azul
+2022,borregos_cem,ONEFA,14 Grandes,1,Azul
+2022,borregos_gdl,ONEFA,14 Grandes,1,Azul
+2022,borregos_pue,ONEFA,14 Grandes,1,Azul
+2022,burros_ipn,ONEFA,14 Grandes,1,Azul
+2022,potros_uaem,ONEFA,14 Grandes,1,Azul
+2022,pumas_aca,ONEFA,14 Grandes,1,Azul
+2022,aguilas_ipn,ONEFA,14 Grandes,1,Oro
+2022,anahuac_mx,ONEFA,14 Grandes,1,Oro
+2022,aztecas_udlap,ONEFA,14 Grandes,1,Oro
+2022,borregos_ccm,ONEFA,14 Grandes,1,Oro
+2022,borregos_mty,ONEFA,14 Grandes,1,Oro
+2022,linces_uvm,ONEFA,14 Grandes,1,Oro
+2022,pumas_cu,ONEFA,14 Grandes,1,Oro
+2022,anahuac_qro,ONEFA,Nacional,2,Centro
+2022,buhos_ipn,ONEFA,Nacional,2,Centro
+2022,frailes_ut,ONEFA,Nacional,2,Centro
+2022,halcones_uv,ONEFA,Nacional,2,Centro
+2022,lobos_ulm,ONEFA,Nacional,2,Centro
+2022,panteras_21,ONEFA,Nacional,2,Centro
+2022,redwolves_qro,ONEFA,Nacional,2,Centro
+2022,tecos_uag,ONEFA,Nacional,2,Centro
+2022,toros_chapingo,ONEFA,Nacional,2,Centro
+2022,anahuac_cun,ONEFA,Nacional,2,Independencia
+2022,borregos_qro,ONEFA,Nacional,2,Independencia
+2022,cardinals_uiw,ONEFA,Nacional,2,Independencia
+2022,correcaminos_uat,ONEFA,Nacional,2,Independencia
+2022,lobos_uadec,ONEFA,Nacional,2,Independencia
+2022,aguilas_uach,ONEFA,Nacional,2,Revolución
+2022,cimarrones_uabc,ONEFA,Nacional,2,Revolución
+2022,indios_uacj,ONEFA,Nacional,2,Revolución
+2022,potros_itson,ONEFA,Nacional,2,Revolución
+2022,zorros_cetys,ONEFA,Nacional,2,Revolución
+2023,aztecas_udlap,ONEFA,14 Grandes,1,Grupo A
+2023,borregos_ccm,ONEFA,14 Grandes,1,Grupo A
+2023,borregos_gdl,ONEFA,14 Grandes,1,Grupo A
+2023,borregos_mty,ONEFA,14 Grandes,1,Grupo A
+2023,borregos_pue,ONEFA,14 Grandes,1,Grupo A
+2023,burros_ipn,ONEFA,14 Grandes,1,Grupo A
+2023,pumas_cu,ONEFA,14 Grandes,1,Grupo A
+2023,aguilas_ipn,ONEFA,14 Grandes,1,Grupo B
+2023,anahuac_mx,ONEFA,14 Grandes,1,Grupo B
+2023,autenticos_uanl,ONEFA,14 Grandes,1,Grupo B
+2023,borregos_cem,ONEFA,14 Grandes,1,Grupo B
+2023,linces_uvm,ONEFA,14 Grandes,1,Grupo B
+2023,potros_uaem,ONEFA,14 Grandes,1,Grupo B
+2023,pumas_aca,ONEFA,14 Grandes,1,Grupo B
+2023,anahuac_qro,ONEFA,Nacional,2,Grupo Bajío
+2023,borregos_qro,ONEFA,Nacional,2,Grupo Bajío
+2023,cardinals_uiw,ONEFA,Nacional,2,Grupo Bajío
+2023,lobos_ulm,ONEFA,Nacional,2,Grupo Bajío
+2023,redwolves_qro,ONEFA,Nacional,2,Grupo Bajío
+2023,tecos_uag,ONEFA,Nacional,2,Grupo Bajío
+2023,anahuac_cun,ONEFA,Nacional,2,Grupo Centro
+2023,buhos_ipn,ONEFA,Nacional,2,Grupo Centro
+2023,frailes_ut,ONEFA,Nacional,2,Grupo Centro
+2023,halcones_uv,ONEFA,Nacional,2,Grupo Centro
+2023,jaguares_uteci,ONEFA,Nacional,2,Grupo Centro
+2023,lobos_buap,ONEFA,Nacional,2,Grupo Centro
+2023,toros_chapingo,ONEFA,Nacional,2,Grupo Centro
+2023,aguilas_uach,ONEFA,Nacional,2,Grupo Norte
+2023,cimarrones_uabc,ONEFA,Nacional,2,Grupo Norte
+2023,indios_uacj,ONEFA,Nacional,2,Grupo Norte
+2023,lobos_uadec,ONEFA,Nacional,2,Grupo Norte
+2023,potros_itson,ONEFA,Nacional,2,Grupo Norte
+2023,zorros_cetys,ONEFA,Nacional,2,Grupo Norte
+2024,aguilas_ipn,ONEFA,14 Grandes,1,14 Grandes
+2024,aguilas_uach,ONEFA,14 Grandes,1,14 Grandes
+2024,anahuac_mx,ONEFA,14 Grandes,1,14 Grandes
+2024,autenticos_uanl,ONEFA,14 Grandes,1,14 Grandes
+2024,aztecas_udlap,ONEFA,14 Grandes,1,14 Grandes
+2024,borregos_ccm,ONEFA,14 Grandes,1,14 Grandes
+2024,borregos_cem,ONEFA,14 Grandes,1,14 Grandes
+2024,borregos_gdl,ONEFA,14 Grandes,1,14 Grandes
+2024,borregos_mty,ONEFA,14 Grandes,1,14 Grandes
+2024,borregos_pue,ONEFA,14 Grandes,1,14 Grandes
+2024,burros_ipn,ONEFA,14 Grandes,1,14 Grandes
+2024,linces_uvm,ONEFA,14 Grandes,1,14 Grandes
+2024,pumas_aca,ONEFA,14 Grandes,1,14 Grandes
+2024,pumas_cu,ONEFA,14 Grandes,1,14 Grandes
+2024,anahuac_qro,ONEFA,Nacional,2,Bajío
+2024,borregos_qro,ONEFA,Nacional,2,Bajío
+2024,cardinals_uiw,ONEFA,Nacional,2,Bajío
+2024,lobos_uadec,ONEFA,Nacional,2,Bajío
+2024,lobos_ulm,ONEFA,Nacional,2,Bajío
+2024,redwolves_qro,ONEFA,Nacional,2,Bajío
+2024,tecos_uag,ONEFA,Nacional,2,Bajío
+2024,anahuac_cun,ONEFA,Nacional,2,Centro
+2024,buhos_ipn,ONEFA,Nacional,2,Centro
+2024,frailes_ut,ONEFA,Nacional,2,Centro
+2024,halcones_uv,ONEFA,Nacional,2,Centro
+2024,panteras_21,ONEFA,Nacional,2,Centro
+2024,potros_uaem,ONEFA,Nacional,2,Centro
+2024,toros_chapingo,ONEFA,Nacional,2,Centro
+2024,cimarrones_uabc,ONEFA,Nacional,2,Norte
+2024,correcaminos_uat,ONEFA,Nacional,2,Norte
+2024,indios_uacj,ONEFA,Nacional,2,Norte
+2024,potros_itson,ONEFA,Nacional,2,Norte
+2024,zorros_cetys,ONEFA,Nacional,2,Norte
+2025,aguilas_ipn,ONEFA,14 Grandes,1,14 Grandes
+2025,anahuac_mx,ONEFA,14 Grandes,1,14 Grandes
+2025,autenticos_uanl,ONEFA,14 Grandes,1,14 Grandes
+2025,aztecas_udlap,ONEFA,14 Grandes,1,14 Grandes
+2025,borregos_ccm,ONEFA,14 Grandes,1,14 Grandes
+2025,borregos_cem,ONEFA,14 Grandes,1,14 Grandes
+2025,borregos_gdl,ONEFA,14 Grandes,1,14 Grandes
+2025,borregos_mty,ONEFA,14 Grandes,1,14 Grandes
+2025,borregos_pue,ONEFA,14 Grandes,1,14 Grandes
+2025,burros_ipn,ONEFA,14 Grandes,1,14 Grandes
+2025,linces_uvm,ONEFA,14 Grandes,1,14 Grandes
+2025,pumas_aca,ONEFA,14 Grandes,1,14 Grandes
+2025,pumas_cu,ONEFA,14 Grandes,1,14 Grandes
+2025,zorros_cetys,ONEFA,14 Grandes,1,14 Grandes
+2025,anahuac_qro,ONEFA,Nacional,2,Bajío
+2025,borregos_qro,ONEFA,Nacional,2,Bajío
+2025,cardinals_uiw,ONEFA,Nacional,2,Bajío
+2025,lobos_uadec,ONEFA,Nacional,2,Bajío
+2025,lobos_ulm,ONEFA,Nacional,2,Bajío
+2025,redwolves_qro,ONEFA,Nacional,2,Bajío
+2025,tecos_uag,ONEFA,Nacional,2,Bajío
+2025,anahuac_cun,ONEFA,Nacional,2,Centro
+2025,buhos_ipn,ONEFA,Nacional,2,Centro
+2025,frailes_ut,ONEFA,Nacional,2,Centro
+2025,halcones_uv,ONEFA,Nacional,2,Centro
+2025,panteras_21,ONEFA,Nacional,2,Centro
+2025,potros_uaem,ONEFA,Nacional,2,Centro
+2025,toros_chapingo,ONEFA,Nacional,2,Centro
+2025,aguilas_uach,ONEFA,Nacional,2,Norte
+2025,cimarrones_uabc,ONEFA,Nacional,2,Norte
+2025,correcaminos_uat,ONEFA,Nacional,2,Norte
+2025,indios_uacj,ONEFA,Nacional,2,Norte
+2025,potros_itson,ONEFA,Nacional,2,Norte
