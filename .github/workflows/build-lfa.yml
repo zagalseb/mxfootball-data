@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - "data-raw/lfa/**"
+      - "data-raw/onefa/teams.csv"
       - "scripts/lfa/build_lfa.py"
   workflow_dispatch:
 

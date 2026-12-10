@@ -4,7 +4,7 @@ En Google Sheets: Archivo > Descargar > Microsoft Excel (.xlsx). Luego:
 
     python scripts/lfa/import_sheet.py ~/Downloads/LFA_MXFOOTBALL.xlsx
 
-Escribe teams.csv, team_identities.csv, logos.csv y games.csv tal como vienen en el
+Escribe teams.csv, team_identities.csv, logos.csv, games.csv y draft.csv tal como vienen en el
 Sheet (mismas columnas). La traduccion al formato de mxfootball la hace build_lfa.py.
 """
 import sys
@@ -20,6 +20,7 @@ PESTANAS = {
     "team_identities": "team_identities.csv",
     "logos_lfa": "logos.csv",
     "games_LFA": "games.csv",
+    "draft_LFA": "draft.csv",
 }
 
 

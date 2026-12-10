@@ -3,6 +3,7 @@
     lfa/teams/lfa_teams.parquet                      una fila por franquicia (identidad actual)
     lfa/team_identities/lfa_team_identities.parquet  una fila por etapa de nombre/logo (rebrandings)
     lfa/schedule/lfa_schedule.parquet                una fila por partido
+    lfa/draft/lfa_draft.parquet                      una fila por seleccion del draft
 
 Valida todo antes de escribir. Si algo falla, no escribe nada.
 
@@ -23,7 +24,9 @@ SALIDAS = {
     "teams": ROOT / "lfa" / "teams" / "lfa_teams.parquet",
     "identities": ROOT / "lfa" / "team_identities" / "lfa_team_identities.parquet",
     "schedule": ROOT / "lfa" / "schedule" / "lfa_schedule.parquet",
+    "draft": ROOT / "lfa" / "draft" / "lfa_draft.parquet",
 }
+ONEFA_TEAMS = ROOT / "data-raw" / "onefa" / "teams.csv"
 
 LOGO_BASE = "https://rlttycaajdsqovxjdjvx.supabase.co/storage/v1/object/public/"
 LOGO_BUCKET = "API LOGOS"
@@ -247,13 +250,64 @@ def construir_calendario(games, alias_de, identidades, errores) -> pd.DataFrame:
     return df.sort_values(["season", "week_order", "home_team_id"], na_position="last").reset_index(drop=True)
 
 
+def construir_draft(alias_de, identidades, errores, avisos) -> pd.DataFrame:
+    d = pd.read_csv(RAW / "draft.csv", dtype=str)
+    cw = pd.read_csv(RAW / "draft_college_crosswalk.csv", dtype=str)
+    onefa = set(pd.read_csv(ONEFA_TEAMS, dtype=str)["id"])
+
+    d["season"] = d["Año"].astype("string")
+    d["team_id"] = d.Equipo.map(lambda s: alias_de.get(norm(s)))
+    sin = sorted(set(d.loc[d.team_id.isna(), "Equipo"]))
+    if sin:
+        errores.append(f"draft.csv: equipos sin alias en teams.csv: {sin}")
+
+    col_de = {norm(a): b for a, b in zip(cw.college, cw.onefa_team_id)}
+    sin = sorted({c for c in d["Equipo de Origen"].dropna() if norm(c) not in col_de})
+    if sin:
+        errores.append(f"draft.csv: escuelas que no estan en draft_college_crosswalk.csv: {sin}")
+    raros = sorted(set(cw.onefa_team_id.dropna()) - onefa)
+    if raros:
+        errores.append(f"draft_college_crosswalk.csv: ids que no estan en onefa/teams.csv: {raros}")
+
+    d["pick"] = entero(d.Pick)
+    for season, x in d.groupby("season"):
+        rep = x.loc[x.pick.duplicated(), "pick"].tolist()
+        if rep:
+            errores.append(f"draft {season}: picks repetidas {rep}")
+        faltan = sorted(set(range(1, int(x.pick.max()) + 1)) - set(x.pick.dropna().astype(int)))
+        if faltan:
+            avisos.append(f"draft {season}: no hay registro de las picks {faltan}")
+
+    teams_cortos, abbrs = [], []
+    for tid, season in zip(d.team_id, d.season):
+        e = etapa_de(identidades, tid, int(season)) if tid else None
+        teams_cortos.append(e.nombre_corto if e is not None else pd.NA)
+        abbrs.append(e.abreviatura if e is not None else pd.NA)
+
+    df = pd.DataFrame({
+        "season": d.season,
+        "round": entero(d.Ronda),
+        "pick": d.pick,
+        "team_id": d.team_id.astype("string"),
+        "team": pd.array(teams_cortos, dtype="string"),
+        "team_abbr": pd.array(abbrs, dtype="string"),
+        "position": d["Posición"].astype("string"),
+        "player_name": d.Nombre.astype("string"),
+        "college": d["Equipo de Origen"].astype("string"),
+        "college_team_id": d["Equipo de Origen"].map(lambda c: col_de.get(norm(c))).astype("string"),
+    })
+    return df.sort_values(["season", "pick"]).reset_index(drop=True)
+
+
 def main() -> int:
     teams, ident, logos, games = cargar()
     errores: list[str] = []
+    avisos: list[str] = []
     alias_de = validar_equipos(teams, ident, logos, errores)
     identidades = construir_identidades(teams, ident, logos, errores)
     equipos = construir_equipos(teams, identidades)
     calendario = construir_calendario(games, alias_de, identidades, errores)
+    draft = construir_draft(alias_de, identidades, errores, avisos)
 
     if errores:
         print("No se generaron los parquet:")
@@ -261,11 +315,13 @@ def main() -> int:
             print(f"  - {e}")
         return 1
 
-    for nombre, df in (("teams", equipos), ("identities", identidades), ("schedule", calendario)):
+    for nombre, df in (("teams", equipos), ("identities", identidades), ("schedule", calendario), ("draft", draft)):
         SALIDAS[nombre].parent.mkdir(parents=True, exist_ok=True)
         df.to_parquet(SALIDAS[nombre], index=False)
         print(f"OK: {len(df)} filas -> {SALIDAS[nombre].relative_to(ROOT)}")
 
+    for a in avisos:
+        print(f"Aviso: {a}")
     sin_semana = calendario[calendario.week.isna()].groupby("season").size()
     if len(sin_semana):
         print("Partidos sin semana (se publican con week vacio):")

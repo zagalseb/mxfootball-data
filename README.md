@@ -48,8 +48,10 @@ teams = pd.read_parquet(url)
 | `lfa/teams/lfa_teams.parquet` | Una fila por franquicia de la LFA, con su nombre y logo actuales. Incluye equipos que ya no juegan (`activo = False`) |
 | `lfa/team_identities/lfa_team_identities.parquet` | Una fila por etapa de nombre y logo de cada franquicia (`season_start`, `season_end`). Ejemplo: `LFA-OSO` fue Fundidores de Monterrey 2017-2024 y es Osos de Monterrey desde 2025 |
 | `lfa/schedule/lfa_schedule.parquet` | Resultados desde 2016, una fila por partido. Mismas columnas base que `onefa_schedule`. `home_team` / `away_team` usan el nombre que el equipo tenia esa temporada |
+| `lfa/draft/lfa_draft.parquet` | Draft de la LFA, una fila por seleccion. `college_team_id` es el `id` de la escuela en `onefa_teams` |
+| `data-raw/lfa/draft_college_crosswalk.csv` | Nombre de la escuela como viene en el draft -> `id` de la ONEFA |
 | `data-raw/lfa/*.csv` | Export del Google Sheet "LFA MXFOOTBALL" (`scripts/lfa/import_sheet.py`) |
-| `scripts/lfa/build_lfa.py` | Valida los CSV y genera los tres parquet |
+| `scripts/lfa/build_lfa.py` | Valida los CSV y genera los parquet de la LFA |
 
 Notas de la LFA:
 - `week` esta vacio en las temporadas cuya semana todavia no se confirma (2019, 2020, 2023-2025 y los playoffs de 2022). `date` esta vacio en todas por ahora.
