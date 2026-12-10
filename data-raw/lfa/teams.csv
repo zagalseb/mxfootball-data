@@ -1,0 +1,20 @@
+team_id,league,team_abbr,team_name,team_nickname,team_location,state,stadium,division,color_primary,color_secondary,first_season,last_season,is_active,aliases
+LFA-CAU,LFA,CAU,Caudillos de Chihuahua,Caudillos,Chihuahua,Chihuahua,,,#04273C,#967633,2023,,True,CAUDILLOS
+LFA-OSO,LFA,OSO,Osos de Monterrey,Osos,Monterrey,Nuevo León,,,#000000,#e94624,2017,,True,OSOS;FUNDIDORES
+LFA-DIN,LFA,DIN,Dinos de Saltillo,Dinos,Saltillo,Coahuila,,,#661081,#ffffff,2017,,True,DINOS
+LFA-MAK,LFA,MAK,Makos de Cancún,Makos,Cancún,Quintana Roo,,,#1C2A41,#BBC3C7,2027,,True,MAKOS
+LFA-MEX,LFA,MEX,Mexicas de la Ciudad de México,Mexicas,Ciudad de México,Ciudad de México,,,#c30811,#000000,2016,,True,MEXICAS
+LFA-PAN,LFA,PAN,Panteras de la Ciudad de México,Panteras,Ciudad de México,Ciudad de México,,,#a4ad57,#0B0D0C,2027,,True,PANTERAS
+LFA-RAP,LFA,RAP,Raptors del Valle de México,Raptors,Atizapan de Zaragoza,Estado de México,,,#1E2C0F,#DEDD00,2016,,True,RAPTORS
+LFA-REY,LFA,REY,Reyes de Jalisco,Reyes,Guadalajara,Jalisco,,,#014791,#fdd409,2022,,True,REYES
+LFA-TOR,LFA,TOR,Toros del Estado de México,Toros,,Estado de México,,,#fb0102,#000000,2027,,True,TOROS
+LFA-GAN,LFA,GAN,Gallos Negros de Querétaro,Gallos Negros,Querétaro,Querétaro,,,#1b57a3,#000000,2022,,True,GALLOS;GALLOS NEGROS
+LFA-PIO,LFA,PIO,Pioneros de Querétaro,Pioneros,Querétaro,Querétaro,,,,,2020,2020,False,PIONEROS
+LFA-TOL,LFA,TOL,Osos de Toluca,Osos,Toluca,Estado de México,,,,,2019,2020,False,TOLUCA;OSOS TOLUCA
+LFA-ARC,LFA,ARC,Arcángeles de Puebla,Arcángeles,Puebla,Puebla,,,,,2025,2025,False,ARCANGELES
+LFA-JEF,LFA,JEF,Jefes de Ciudad Juárez,Jefes,Ciudad Juárez,Chihuahua,,,,,2023,2024,False,JEFES
+LFA-ART,LFA,ART,Artilleros de Puebla,Artilleros,Puebla,Puebla,,,,,2019,2020,False,ARTILLEROS
+LFA-RED,LFA,RED,Reds de la Ciudad de México,Reds,Ciudad de México,Ciudad de México,,,,,2023,2023,False,REDS
+LFA-GAL,LFA,GAL,Galgos de Tijuana,Galgos,Tijuana,Baja California,,,,,2022,2024,False,GALGOS
+LFA-CON,LFA,CON,Condors CDMX,Condors,Ciudad de México,Ciudad de México,,,,,2016,2020,False,CONDORS
+LFA-MAY,LFA,MAY,Mayas CDMX,Mayas,Ciudad de México,Ciudad de México,,,,,2016,2019,False,MAYAS
