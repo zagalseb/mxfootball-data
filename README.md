@@ -1,7 +1,7 @@
 # mxfootball-data
 
 Datos de futbol americano en Mexico en archivos parquet, para leerlos desde Python.
-Una carpeta por liga (`onefa/`, despues `lfa/`). Inspirado en `sportsdataverse-data`.
+Una carpeta por liga (`onefa/` y `lfa/`). Inspirado en `sportsdataverse-data`.
 
 Se leen con el paquete [`mxfootball`](https://github.com/zagalseb/mxfootball-py):
 
@@ -40,6 +40,15 @@ teams = pd.read_parquet(url)
 | `data-raw/onefa/covercero_team_crosswalk.csv` | Equipos de covercero -> `id` de mxfootball |
 | `data-raw/onefa/teams.csv` | Fuente editable; de aqui se genera el parquet |
 | `scripts/onefa/build_teams.py` | Valida el CSV y genera el parquet |
+| `lfa/teams/lfa_teams.parquet` | Una fila por equipo de la LFA (activos e historicos), con colores y logo actual |
+| `lfa/team_identities/lfa_team_identities.parquet` | Nombre, abreviatura y logo de cada equipo por rango de temporadas (Fundidores 2017-2024 -> Osos 2025-) |
+| `lfa/logos/lfa_logos.parquet` | Logos de Supabase Storage por equipo y rango de temporadas |
+| `lfa/schedule/lfa_schedule.parquet` | Resultados 2016-2026, una fila por partido |
+| `lfa/draft/lfa_draft.parquet` | Draft 2025, 2026 y 2027, una fila por pick |
+| `lfa/rosters/lfa_rosters.parquet` | Rosters por temporada (por ahora 2026) |
+| `data-raw/lfa/LFA_MXFOOTBALL.xlsx` | Fuente de todo lo de la LFA: el Google Sheet "LFA MXFOOTBALL" descargado como Excel |
+| `data-raw/lfa/school_crosswalk.csv` | Nombre de escuela (como viene en draft/rosters) -> `id` de equipo ONEFA |
+| `scripts/lfa/build_lfa.py` | Valida el Excel y genera todos los parquet de la LFA |
 
 ## Columnas de `onefa_teams`
 
@@ -75,3 +84,25 @@ Si trabajas en local, haz `git pull` antes de editar, porque la Action agrega co
 
 El `id` de un equipo no cambia aunque cambie su nombre; todo lo demas (juegos,
 jugadores, jugadas) se va a referenciar con ese `id`.
+
+## Actualizar la LFA
+
+Todo sale del Google Sheet **LFA MXFOOTBALL** (pestanas `teams_lfa`, `team_identities`,
+`logos_lfa`, `games_LFA`, `draft_LFA`, `rosters_lfa`).
+
+1. En el Sheet: Archivo > Descargar > Microsoft Excel (.xlsx).
+2. Guardarlo como `data-raw/lfa/LFA_MXFOOTBALL.xlsx` y subirlo a `main`.
+3. La Action `build-lfa.yml` regenera los parquet de `lfa/`. X roja = el log dice que fila falla.
+
+Reglas que revisa el script:
+
+- Todo equipo que aparezca en juegos, draft o rosters tiene que resolverse con `team_abbr`
+  o con la columna `aliases` de `teams_lfa` (separados por `;`, sin importar acentos ni mayusculas).
+- Marcador en `games_LFA` como `visita - local` (`13 - 29`).
+- `semana`: numero = semana de temporada regular; texto (`Semifinal`, `Final`) = ronda de playoffs.
+- `draft_LFA`: sin picks repetidos por ano; `Nota` es opcional (trades).
+- `rosters_lfa`: necesita la columna `Temporada`. Alturas o pesos raros solo generan un aviso.
+
+`game_id` es `LFA-<temporada>-<nnn>` en orden de fecha dentro de la temporada. La fecha
+se usa solo para ordenar y no se publica. Si cambia el orden de los juegos de una temporada,
+cambian sus `game_id`.
