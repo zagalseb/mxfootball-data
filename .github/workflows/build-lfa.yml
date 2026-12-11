@@ -1,0 +1,37 @@
+name: Generar parquet LFA
+
+# Se corre solo al subir un nuevo LFA_MXFOOTBALL.xlsx (o el crosswalk / script).
+on:
+  push:
+    branches: [main]
+    paths:
+      - "data-raw/lfa/**"
+      - "scripts/lfa/build_lfa.py"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q pandas pyarrow openpyxl
+      - name: Validar el Excel y generar los parquet
+        run: python scripts/lfa/build_lfa.py
+      - name: Guardar los parquet si cambiaron
+        run: |
+          if [ -n "$(git status --porcelain lfa/)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add lfa/
+            git commit -m "Actualizar parquet LFA"
+            git pull --rebase -q origin main
+            git push
+          else
+            echo "Los parquet de la LFA no cambiaron."
+          fi
